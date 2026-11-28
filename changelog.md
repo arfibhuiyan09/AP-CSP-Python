@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file. This project adheres to a standard chronological logging format.
 ##### (for AP CSP tracking, refer to the README.md file)
 
+## [2026-11-27]
+### Added
+- `Python/misc/side-projects/digit_game.py`: a constant digit-guessing game for constants like pi, e, phi, root 2, etc.
+### Changed
+- Added orange, amd dark grey to the ANSI directory in `Python/misc/ansi.py`.
+
+
 ## [2026-11-19]
 ### Changed
 - `Q2-midterm-reflection.md` to add Q5 and Q6
