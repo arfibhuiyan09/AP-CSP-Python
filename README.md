@@ -50,4 +50,5 @@ Wow! its a Codespace!
 | **11/10/26** | **3.8 Iteration** | Review of `while` loops | — |
 | **11/13/26** | **5.1 Beneficial and Harmful Effects** | Refactoring responses | — |
 | **11/18-19/26** | **—** | Test Corrections | — |
+| **11/25/26** | **—** | Finishing Test Corrections | — |
 | **11/27/26*** | **—** | Created a constant digit-guessing game (`digit_game.py`) | — |

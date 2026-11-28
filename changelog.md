@@ -9,6 +9,9 @@ All notable changes to this project will be documented in this file. This projec
 ### Changed
 - Added orange, amd dark grey to the ANSI directory in `Python/misc/ansi.py`.
 
+## [2026-11-25]
+### Changed
+- Finished `Q2-midterm-reflection.md` with all 25 questions
 
 ## [2026-11-19]
 ### Changed
