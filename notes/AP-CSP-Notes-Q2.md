@@ -6,6 +6,7 @@
 - [If-Then-Else Practice (3.6)](#more-if-then-else-practice)
 - [Nested If-Then-Else Practice (3.7)](#more-nested-if-else-practice)
 - [While Loop Recap (3.8)](#while-loop-recap)
+- [Functions (3.9)](#functions)
 
 ---
 
@@ -372,4 +373,93 @@ err_3: logic error: it prints "grade_arr" not the values of grade_arr
     - TROUBLESHOOT: just remove the quotation marks
 """
 ```
-`last updated: 11/10/26`
+
+## functions!
+##### 11/30/26
+
+`def` ← keyword to **def**ining a function
+
+```py
+# example of a simple code snippet with a function
+
+# Step 2: create an adding function by taking 2 parameters (numbers) and returning the added value 
+def add(num1, num2):
+    calc_sum = num1 + num2
+    return calc_sum
+
+# Step 1: define num1 and num2 to use in the add() function
+num1 = int(input("enter the first number to add:"))
+num2 = int(input("enter the second number to add:"))
+
+# Step 3: store the value of the returned value of add() in calc_sum
+calc_sum = add(num1, num2)
+
+# Step 4: print whatever calc_sum is to the console
+print(calc_sum)
+```
+
+### Version with a main() function:
+
+```py
+def main():
+    # Step 2: define num1 and num2 to use in the add() function
+    num1 = int(input("enter the first number to add:"))
+    num2 = int(input("enter the second number to add:"))
+
+    # Step 4: store the value of the returned value of add() in calc_sum
+    calc_sum = add(num1, num2)
+
+    # Step 5: print whatever calc_sum is to the console
+    print(calc_sum)
+
+# Step 3: create an adding function by taking 2 parameters (numbers) and returning the added value 
+def add(num1, num2):
+    calc_sum = num1 + num2
+    return calc_sum
+
+# Step 1: explicitly instruct python to run the main() function
+main()
+
+```
+* tip: its probably best to make a `main()` function to store all the code
+    - you must consider the scope of variables if you use a `main()` function since vars in a function can only stay in a function.
+
+## for loops
+
+`for` ← keyword to defining a `for loop` <br>
+    
+    - this interates INSIDE a list or dict
+
+```py
+# example of a for loop from my python project (6/7/26):
+
+def arithmetic():
+    arithmeticcount = 0
+
+    for question, answer in arithmetic_dict.items():
+        user_input = input(f"{question} ").strip().lower()
+
+        if user_input == answer.lower():
+            print("correct")
+            arithmeticcount += 1
+        else:
+            print("no")
+
+    return arithmeticcount
+
+"""
+what does it do??
+    1st: it defines arithmetriccount to 0
+    2nd: for every question and its answer in arithmetic_dict.items(), ask the user the question
+    3rd: the code strips all whitespaces on the front and end and converts all the characters to lowercase to help input cleaning
+        3rd A: if the user gets the answer correct, print 'correct' and add 1 to arithmetriccount
+        3rd B: if the user gets the answer wrong, print 'no'
+    4th: return the value of arithmeticcount to the main code (since this is in a function)
+
+"""
+
+```
+
+<br>
+
+`last updated: 11/30/26`

@@ -52,3 +52,4 @@ Wow! its a Codespace!
 | **11/18-19/26** | **—** | Test Corrections | — |
 | **11/25/26** | **—** | Finishing Test Corrections | — |
 | **11/27/26*** | **—** | Created a constant digit-guessing game (`digit_game.py`) | — |
+| **11/30/26** | **3.8 Iteration, 3.9 Developing Algorithms** | Intro to Functions and For Loops | — |
