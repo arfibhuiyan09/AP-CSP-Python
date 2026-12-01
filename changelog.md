@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file. This projec
 
 ## [2026-12-01]
 ### Added
-- added a WIP speed feature to `typewriter.py`
+- Added a customiseable (pres-selected) speed feature to `typewriter.py`
 
 ## [2026-11-30]
 ### Changed
