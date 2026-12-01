@@ -11,18 +11,34 @@ to iterate through each index with a end="", flush=True to suppress the new line
 
 """
 
-def effect(word):
+def effect(word, anim_speed):
+
+    anim_speed = speed(anim_speed)
+
     letters = list(word)
     print()
     
     for char in range(len(word)):
         print(letters[char], end="", flush=True) 
-        time.sleep(0.075)
+        time.sleep(anim_speed)
     return True
+
+def speed(anim_speed):
+
+    SPEED_DICT = {
+        "160": 0.075,
+        "200": 0.06,
+        "240": 0.05,
+        "280": 0.0429,
+        "320": 0.0375
+    }
+
+    anim_speed = SPEED_DICT.get(anim_speed)
 
 while True:
     word = input("What word do you want to be animated in a typewriter style? ")
-    completion_status = effect(word)
+    anim_speed = int(input("How fast do you want the animation to be in WPM? ('160', '200', '240', '280', '320') ").strip())
+    completion_status = effect(word, anim_speed)
 
     if completion_status: 
         while True:
