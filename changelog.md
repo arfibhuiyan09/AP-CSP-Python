@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file. This project adheres to a standard chronological logging format.
 ##### (for AP CSP tracking, refer to the README.md file)
 
+## [2026-12-01]
+### Added
+- added a WIP speed feature to `typewriter.py`
+
 ## [2026-11-30]
 ### Changed
 - Added video notes for functions and for loops in `notes/AP-CSP-Notes-Q2.md` with examples
