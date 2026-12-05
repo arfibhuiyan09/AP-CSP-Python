@@ -1,55 +1,66 @@
 # Changelog
 
-All notable changes to this project will be documented in this file. This project adheres to a standard chronological logging format.
-##### (for AP CSP tracking, refer to the README.md file)
+All notable changes to this project will be documented in this file. This project follows a standard chronological logging format.
+
+For AP CSP tracking, refer to the [README.md](README.md) file.
+
+## [2026-12-04]
+### Added
+- Tested file I/O in `Python/misc/IO` with `IO.py` including reading, writing, appending, and deleting.
+### Deleted
+- Removed `Python/misc/side-projects/totally_a_normal_calculator.py`.
+
+## [2026-12-03]
+### Added
+- `Python/misc/side-projects/totally_a_normal_calculator.py`: a calculator project.
 
 ## [2026-12-01]
 ### Added
-- Added a customiseable (pres-selected) speed feature to `typewriter.py`
+- Added a customizable, pre-selected speed feature to `Python/misc/side-projects/typewriter.py`.
 
 ## [2026-11-30]
 ### Changed
-- Added video notes for functions and for loops in `notes/AP-CSP-Notes-Q2.md` with examples
+- Added video notes for functions and for loops in `notes/AP-CSP-Notes-Q2.md` with examples.
 
 ## [2026-11-27]
 ### Added
 - `Python/misc/side-projects/digit_game.py`: a constant digit-guessing game for constants like pi, e, phi, root 2, etc.
 ### Changed
-- Added orange, amd dark grey to the ANSI directory in `Python/misc/ansi.py`.
+- Added orange and dark grey to the ANSI directory in `Python/misc/ansi.py`.
 
 ## [2026-11-25]
 ### Changed
-- Finished `Q2-midterm-reflection.md` with all 25 questions
+- Finished `notes/misc/Q2-midterm-reflection.md` with all 25 questions.
 
 ## [2026-11-19]
 ### Changed
-- `Q2-midterm-reflection.md` to add Q5 and Q6
+- Updated `notes/misc/Q2-midterm-reflection.md` to add Q5 and Q6.
 
 ## [2026-11-18]
 ### Added
-- `Q2-midterm-reflection.md` for test corrections for Q1-4
+- `notes/misc/Q2-midterm-reflection.md` for test corrections for Q1-4.
 
 ## [2026-11-13]
 ### Changed
-- Refactored some of the responses in `notes/Worksheets/Ethical-Uses-of-AI.md`
+- Refactored some of the responses in `notes/Worksheets/Ethical-Uses-of-AI.md`.
 
 ## [2026-11-10]
 ### Changed
-- Updated `AP-CSP-Notes-Q2.md` to include review of `while` loops
+- Updated `notes/AP-CSP-Notes-Q2.md` to include review of `while` loops.
 
 ## [2026-11-09]
 ### Added
-- `Ethical-Uses-of-AI-sub-work.md` sub work; did all of the scenarops plus PSQs
+- `notes/Worksheets/Ethical-Uses-of-AI-sub-work.md` sub work; completed all of the scenarios and PSQs.
 
 ## [2026-11-06]
 ### Added
-- `changelog.md` added to isolate changes in the `ap-csp-python` repo to a different file for more readability.
+- `changelog.md` was added to isolate changes in the `ap-csp-python` repo in a separate file for readability.
 ### Changed
-- Updated the folder names to remove spaces
+- Updated folder names to replace spaces with hyphenated names.
 
 ## [2026-11-05]
 ### Added
-- `Ethical-Uses-of-AI.md` covering classroom activities on the ethical uses of AI.
+- `notes/Worksheets/Ethical-Uses-of-AI.md`, covering classroom activities on the ethical uses of AI.
 
 ## [2026-11-04]
 ### Added
@@ -79,7 +90,7 @@ All notable changes to this project will be documented in this file. This projec
 
 ## [2026-10-21]
 ### Changed
-- Updated `Python/misc/side projects/rand_num.py` to lower print verbosity and increase algorithm performance.
+- Updated `Python/misc/side-projects/rand_num.py` to lower print verbosity and increase algorithm performance.
 
 ## [2026-10-20]
 ### Fixed
@@ -105,7 +116,7 @@ All notable changes to this project will be documented in this file. This projec
 
 ## [2026-10-10]
 ### Changed
-- Updated `Python/misc/side projects/rand_num.py` with custom search implementations (Binary, Linear, and Bogo search).
+- Updated `Python/misc/side-projects/rand_num.py` with custom search implementations (Binary, Linear, and Bogo search).
 
 ## [2026-10-07]
 ### Changed
@@ -117,14 +128,14 @@ All notable changes to this project will be documented in this file. This projec
 
 ## [2026-10-05]
 ### Added
-- `Python/misc/side projects/typewriter.py` to experiment with time delays and standard stream parameters.
+- `Python/misc/side-projects/typewriter.py` to experiment with time delays and standard stream parameters.
 ### Changed
-- Updated `Python/misc/side projects/rand_num.py` with parameter debugging (`print(x,y,z)`) and a calculation fix.
+- Updated `Python/misc/side-projects/rand_num.py` with parameter debugging (`print(x,y,z)`) and a calculation fix.
 
 ## [2026-10-04]
 ### Added
-- Created `Python/misc/side projects/` deeply nested workspace directory.
-- `Python/misc/side projects/rand_num.py` with descriptive algorithm documentation strings.
+- Created `Python/misc/side-projects/` workspace directory.
+- `Python/misc/side-projects/rand_num.py` with descriptive algorithm documentation strings.
 ### Changed
 - Updated `3.10 Lists/scenario2_cont_list.py` to include functional docstrings.
 
