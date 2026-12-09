@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file. This projec
 
 For AP CSP tracking, refer to the [README.md](README.md) file.
 
+## [2026-12-09]
+### Changed
+- Added code-tracing with functions demos in `notes/AP-CSP-Notes-Q2.md` with a MS paint flowchart aswell.
+
 ## [2026-12-04]
 ### Added
 - Tested file I/O in `Python/misc/IO` with `IO.py` including reading, writing, appending, and deleting.

@@ -494,7 +494,7 @@ if __name__ == "__main__":
     main()
 ```
 
-* more complex version of the 1st code:
+### more complex version of the 1st code:
 
 ```py
 
@@ -556,9 +556,9 @@ if __name__ == "__main__":
 
 ```
 
-* flowchart:
+### flowchart:
 
-```
+<img src="misc/12-09-26-diagram.jpg" alt="a horrid flowchart i made in MS paint of the code snippet above :D" width="450">
 
 <br>
 
