@@ -7,6 +7,7 @@
 - [Nested If-Then-Else Practice (3.7)](#more-nested-if-else-practice)
 - [While Loop Recap (3.8)](#while-loop-recap)
 - [Functions (3.9)](#functions)
+    - [Code Tracing with Functions](#code-tracing)
 
 ---
 
@@ -460,6 +461,105 @@ what does it do??
 
 ```
 
+## Code Tracing:
+##### 12/09/26
+
+* what does this code do?
+
+```py
+# Code Tracing:
+
+# step 2: gives the user a choice to make: whether to keep or leave the cat and going in their own respective branches
+def main():
+    print("You walk on the street and see a cat.")
+    choice = input("Make a choice: (SAVE or LEAVE) ")
+    
+    if choice == "SAVE":
+        save_branch()
+    elif choice == "LEAVE":
+        leave_branch()
+        
+# step 3A: the user saved the cat, named the cat, and is hungry.
+def save_branch():
+    print("you saved the cat and kept it.")
+    name = input("give a name for your cat.")
+    print(f"{name} is now purring and hungry.")
+    
+# step 3B: the user left the cat, and the program calls them a "monster"
+def leave_branch():
+    print("you left the cat behind, you monster...")
+    
+# step 1: if the file specifically calls for the main function, it runs main(); skipping it if it is imported to another file
+if __name__ == "__main__":
+    main()
+```
+
+* more complex version of the 1st code:
+
+```py
+
+# step 2: gives the user a choice to make: whether to keep or leave the cat and going in their own respective branches
+    # main() also creates a int point var (likely a morality var) that increases if the user saves the cat while inputing the var inside the branch functions
+
+def main():
+    print("You walk into a street and see a cat.")
+    choice = input("Make a choice (SAVE or LEAVE): ")
+    points = 0
+
+    if choice == "SAVE":
+        points += 1
+        save_branch(points)
+    elif choice == "LEAVE":
+        leave_branch(points)
+
+# step 3A: the user saved the cat, named the cat, and is hungry; the terminal now asks "what will you do"
+
+def save_branch(points):
+    print("You decide to save the cat and keep it")
+    name = input("What will you name your cat? ")
+    print(name + " is now purring and hungry.")
+    choice = input("What will you do? (FEED or ABANDON): ")
+
+    # step 3Ai: if the user feeds the cat, they gain +1 (morality) points and displays "the cat is happy"
+    if choice == "FEED":
+        points += 1
+        print("You feed the cat. The cat is now happy.")
+        endgame(points)
+
+    # step 3Aii: if the user abandons the cat, the leave branch is entered with the points var as the parameter
+    elif choice == "ABANDON":
+        leave_branch(points)
+
+# step 3B: the user left the cat and the program calls them a "monster", entering the endgame function with the points var as the parameter
+def leave_branch(points):
+    print("You leave the cat behind. You monster.")
+    endgame(points)
+
+# step 4: both branches converges to this function, essentially acting as a "morality" function of this user's actions
+    # this function initially displays their points using concat after masking the points var to string.
+def endgame(points):
+    print("You earned " + str(points) + " points this run.")
+
+    # step 4A: if their points were above 1, the console congratulates them
+    if points > 1:
+        print("You made a bunch of good choices!")
+    # step 4B: if their points were exactly 1, the console says they made good, and bad decisons
+    elif points == 1:
+        print("You made good choices and bad choices.")
+    # step 4C: if their points were exactly 0, the console says they made no good choices "How terribly sad."
+    elif points == 0:
+        print("You made no good choices. How terribly sad.")
+
+# step 1: if the file specifically calls for the main function, it runs main(); skipping it if it is imported to another file
+if __name__ == "__main__":
+    main()
+
+```
+
+* flowchart:
+
+```
+
 <br>
 
-`last updated: 11/30/26`
+`last updated: 12/09/26`
