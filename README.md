@@ -67,7 +67,6 @@ Optional code is listed in the separate table below.
 ## SemVer
 
 - **Current version:** `v1.16.0`
-- **Latest category:** Minor — Bubble Sort is a backward-compatible new feature
 - **Latest update:** `12/18/26 Bubble Sort Test`
 
 SemVer categories used for this repository:

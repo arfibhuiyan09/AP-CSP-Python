@@ -7,6 +7,8 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 ## [2026-12-18]
 ### Added
 - `Python/misc/bubble.py`: experimentation with sorting algorithms, using bubble sort as the first test.
+### Changed
+- Added SemVer tags in `README.md` all-time
 
 ## [2026-12-15]
 ### Added
