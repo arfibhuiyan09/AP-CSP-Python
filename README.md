@@ -66,12 +66,62 @@ Optional code is listed in the separate table below.
 
 ## SemVer
 
-- **Current version:** `v1.1.0`
-- **Category:** Minor — new Bubble Sort feature
-- **Update:** `12/18/26 Bubble Sort Test`
+- **Current version:** `v1.16.0`
+- **Latest category:** Minor — Bubble Sort is a backward-compatible new feature
+- **Latest update:** `12/18/26 Bubble Sort Test`
 
 SemVer categories used for this repository:
 
-- **Major (`X.0.0`):** Breaking or incompatible changes
-- **Minor (`1.X.0`):** Backward-compatible new features or added code
-- **Patch (`1.0.X`):** Backward-compatible bug fixes or edited/deleted code that does not add a feature
+- **Major:** Breaking or incompatible changes (`X.0.0`)
+- **Minor:** Backward-compatible new features or added code (`1.X.0`)
+- **Patch:** Bug fixes, edits, documentation, or deleted code (`1.1.X`)
+
+Each release below follows the repository's chronological update history. Minor releases reset the patch number; patch releases increase only the patch number.
+
+| Date | Update | Category | Version |
+| :--- | :--- | :--- | :--- |
+| 09/11/26 | Repository initialization and initial folders | Minor — initial added code | **v1.0.0** |
+| 09/14/26 | Added notes and repository documentation | Minor — added code | **v1.1.0** |
+| 09/15/26 | Added Internet vocabulary notes | Patch — documentation | **v1.1.1** |
+| 09/16/26 | Practiced conditional code | Patch — edited code | **v1.1.2** |
+| 09/18/26 | Added worksheet and folder | Minor — added code | **v1.2.0** |
+| 09/21/26 | Updated Internet notes | Patch — documentation | **v1.2.1** |
+| 09/22/26 | Updated IPv4/IPv6 notes | Patch — documentation | **v1.2.2** |
+| 09/23/26 | Added modulo examples | Patch — added practice code | **v1.2.3** |
+| 09/24/26 | Added Individual Contest 2 | Patch — test/assignment code | **v1.2.4** |
+| 09/26/26 | Added match/raise optional code | Minor — added code | **v1.3.0** |
+| 09/28/26 | Added loops and while-loop examples | Minor — added code | **v1.4.0** |
+| 09/29/26 | Added nested condition and reorganized code | Minor — added code and restructure | **v1.5.0** |
+| 09/30/26 | Added lists folder and examples | Minor — new feature/topic | **v1.6.0** |
+| 10/01/26 | Reworked lists scenario | Patch — implementation update | **v1.6.1** |
+| 10/02/26 | Made quality-of-life updates | Patch — edited code | **v1.6.2** |
+| 10/04/26 | Added docstrings and side-project folder | Minor — added code and documentation | **v1.7.0** |
+| 10/05/26 | Fixed a bug and changed print parameters | Patch — bug fix | **v1.7.1** |
+| 10/06/26 | Updated while-loop tracing and analysis | Patch — documentation | **v1.7.2** |
+| 10/07/26 | Updated loops and lists tracing | Patch — documentation | **v1.7.3** |
+| 10/10/26 | Added binary, bogo, and linear search code | Minor — new algorithm feature | **v1.8.0** |
+| 10/13/26 | Added Boolean operator lecture | Minor — new topic/code | **v1.9.0** |
+| 10/14/26 | Updated truth-table practice | Patch — documentation | **v1.9.1** |
+| 10/15/26 | Added notes directory structure | Patch — documentation structure | **v1.9.2** |
+| 10/16/26 | Split notes into quarterly files | Minor — restructure and added documentation | **v1.10.0** |
+| 10/20/26 | Fixed broken code blocks | Patch — bug fix | **v1.10.1** |
+| 10/21/26 | Reduced algorithm print statements | Patch — edited code | **v1.10.2** |
+| 10/26/26 | Added `.gitignore` and removed clutter | Patch — cleanup | **v1.10.3** |
+| 10/27/26 | Added conditional practice | Patch — edited code | **v1.10.4** |
+| 10/28/26 | Added nested conditional practice | Patch — edited code | **v1.10.5** |
+| 10/29/26 | Added Boolean Logic practice | Patch — edited code | **v1.10.6** |
+| 11/04/26 | Added Individual Contest 3 | Patch — test/assignment code | **v1.10.7** |
+| 11/05/26 | Added AI ethics activities | Patch — documentation | **v1.10.8** |
+| 11/06/26 | Added changelog and fixed VS Code runtime issues | Patch — bug fixes and documentation | **v1.10.9** |
+| 11/09/26 | Added AI ethics sub-work | Patch — documentation | **v1.10.10** |
+| 11/10/26 | Updated while-loop review | Patch — documentation | **v1.10.11** |
+| 11/13/26 | Refactored Ethical Uses of AI notes | Patch — refactor | **v1.10.12** |
+| 11/18-19/26 | Added test corrections | Patch — documentation | **v1.10.13** |
+| 11/25/26 | Finished test corrections | Patch — documentation | **v1.10.14** |
+| 11/27/26 | Added digit-guessing game | Minor — added code | **v1.11.0** |
+| 11/30/26 | Added functions and for-loop examples | Minor — new topic/code | **v1.12.0** |
+| 12/01/26 | Added typewriter speed controls | Minor — new feature | **v1.13.0** |
+| 12/04/26 | Added file I/O examples | Minor — new feature | **v1.14.0** |
+| 12/09/26 | Added function code tracing | Patch — documentation | **v1.14.1** |
+| 12/15/26 | Added inefficient calculator | Minor — added code | **v1.15.0** |
+| 12/18/26 | Added Bubble Sort and fixed sort bugs | Minor — new feature | **v1.16.0** |
