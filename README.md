@@ -63,3 +63,15 @@ Optional code is listed in the separate table below.
 | **12/04/26** | `misc/IO/IO.py` | Tested file reading, writing, appending, and deletion |
 | **12/15/26** | `the_most_inefficient_2func_calc.py` | Created an intentionally inefficient calculator |
 | **12/18/26** | `bubble.py` | Experimented with Bubble Sorting + a stopwatch |
+
+## SemVer
+
+- **Current version:** `v1.1.0`
+- **Category:** Minor — new Bubble Sort feature
+- **Update:** `12/18/26 Bubble Sort Test`
+
+SemVer categories used for this repository:
+
+- **Major (`X.0.0`):** Breaking or incompatible changes
+- **Minor (`1.X.0`):** Backward-compatible new features or added code
+- **Patch (`1.0.X`):** Backward-compatible bug fixes or edited/deleted code that does not add a feature
