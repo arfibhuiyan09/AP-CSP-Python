@@ -62,3 +62,4 @@ Optional code is listed in the separate table below.
 | **12/01/26** | `typewriter.py` | Added a customizable speed feature |
 | **12/04/26** | `misc/IO/IO.py` | Tested file reading, writing, appending, and deletion |
 | **12/15/26** | `the_most_inefficient_2func_calc.py` | Created an intentionally inefficient calculator |
+| **12/18/26** | `bubble.py` | Experimented with Bubble Sorting + a stopwatch |

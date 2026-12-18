@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file. This projec
 
 For AP CSP tracking, refer to the [README.md](README.md) file.
 
+## [2026-12-18]
+### Added
+- `Python/misc/bubble.py`: experimentation with sorting algorithms, using bubble sort as the first test.
+
 ## [2026-12-15]
 ### Added
 - `Python/misc/side-projects/the_most_inefficient_2func_calc.py`: an intentionally inefficient terminal calculator for addition and subtraction using two functions.

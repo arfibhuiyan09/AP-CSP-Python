@@ -1,5 +1,6 @@
 #12/18/26
 
+import sys
 import time
 
 #-----------ANSI------------
@@ -26,18 +27,24 @@ def bubble_sort(sort_list):
 
     return sort_list, start
 
-str_list = []
+def main():
 
-while True:
-    number_appended = input("Enter a number to add to the list, or, press 'q' to quit and run the bubble sorter! ").strip()
+    str_list = []
 
-    if number_appended in ["q", "Q", "quit", "Quit", "QUIT"]:
-        break
-    elif number_appended in ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"]:
-        str_list.append(number_appended)
-        print(f"your unsorted list currently: {WHITE}{BOLD}{str_list}{RESET}\n")
-    else:
-        print(f"{BOLD}{RED}Invalid response...{RESET} not appended; please try again!\n")
+    while True:
+        number_appended = input("Enter a number to add to the list, or, press 'q' to quit and run the bubble sorter! ").strip()
+
+        if number_appended in ["q", "Q", "quit", "Quit", "QUIT"]:
+            break
+        elif number_appended.isdigit():
+            str_list.append(number_appended)
+            print(f"your unsorted list currently: {WHITE}{BOLD}{str_list}{RESET}\n")
+        else:
+            print(f"{BOLD}{RED}Invalid response...{RESET} not appended; please try again!\n")
+
+    return str_list
+
+str_list = main()
 
 sort_list = list(map(int, str_list))
 sorted_list, start = bubble_sort(sort_list)
@@ -49,4 +56,15 @@ elapsed_ms = total * 1000
 
 
 print(f"your sorted list is {BOLD}{GREEN}{sorted_list}!")
-print(f"this was done is under {BOLD}{GREEN}{elapsed_ms:.3f} ms!")
+print(f"this was done is under {elapsed_ms:.3f} ms!{RESET}\n")
+
+while True:
+    replay = input("Would you like to try again? ('y' OR 'n') ").lower().strip()
+
+    if replay in ["y", "yes"]:
+        main()
+    elif replay in ["n", "no"]:
+        print("oka")
+        sys.exit()
+    else:
+        print(f"{BOLD}{RED}Invalid response...{RESET} try again!\n")
