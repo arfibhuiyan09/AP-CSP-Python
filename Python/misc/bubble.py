@@ -25,46 +25,48 @@ def bubble_sort(sort_list):
                 sort_list[index], sort_list[index+1] = sort_list[index+1], sort_list[index]
                 not_sorted = True
 
-    return sort_list, start
+    end = time.perf_counter()
+    return sort_list, start, end
 
 def main():
-
-    str_list = []
-
     while True:
-        number_appended = input("Enter a number to add to the list, or, press 'q' to quit and run the bubble sorter! ").strip()
+        str_list = []
 
-        if number_appended in ["q", "Q", "quit", "Quit", "QUIT"]:
-            break
-        elif number_appended.isdigit():
-            str_list.append(number_appended)
-            print(f"your unsorted list currently: {WHITE}{BOLD}{str_list}{RESET}\n")
-        else:
-            print(f"{BOLD}{RED}Invalid response...{RESET} not appended; please try again!\n")
+        while True:
+            number_appended = input("Enter a number to add to the list, or, press 'q' to quit and run the bubble sorter! ").strip()
 
-    return str_list
+            if number_appended in ["q", "Q", "quit", "Quit", "QUIT"]:
 
-str_list = main()
+                if len(str_list) == 0:
+                    print(f"{BOLD}{RED}ERROR: str_list is an empty list...{RESET} populate it with integers!\n")
+                else:
+                    break
+            elif number_appended.isdigit():
+                str_list.append(number_appended)
+                print(f"your unsorted list currently: {WHITE}{BOLD}{str_list}{RESET}\n")
+            else:
+                print(f"{BOLD}{RED}ERROR: Invalid response...{RESET} not appended; please try again!\n")
 
-sort_list = list(map(int, str_list))
-sorted_list, start = bubble_sort(sort_list)
+        sort_list = list(map(int, str_list))
+        sorted_list, start, end = bubble_sort(sort_list)
 
-# time calculations
-end = time.perf_counter()
-total = end - start
-elapsed_ms = total * 1000
+        # time calculations
+        total = end - start
+        elapsed_ms = total * 1000
 
 
-print(f"your sorted list is {BOLD}{GREEN}{sorted_list}!")
-print(f"this was done is under {elapsed_ms:.3f} ms!{RESET}\n")
+        print(f"your sorted list is {BOLD}{GREEN}{sorted_list}!")
+        print(f"this was done in under {elapsed_ms:.3f} ms!{RESET}\n")
 
-while True:
-    replay = input("Would you like to try again? ('y' OR 'n') ").lower().strip()
+        while True:
+            replay = input("Would you like to try again? ('y' OR 'n') ").lower().strip()
 
-    if replay in ["y", "yes"]:
-        main()
-    elif replay in ["n", "no"]:
-        print("oka")
-        sys.exit()
-    else:
-        print(f"{BOLD}{RED}Invalid response...{RESET} try again!\n")
+            if replay in ["y", "yes"]:
+                break
+            elif replay in ["n", "no"]:
+                print("oka")
+                sys.exit()
+            else:
+                print(f"{BOLD}{RED}Invalid response...{RESET} try again!\n")
+
+main()
