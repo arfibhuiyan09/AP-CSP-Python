@@ -63,11 +63,12 @@ Optional code is listed in the separate table below.
 | **12/04/26** | `misc/IO/IO.py` | Tested file reading, writing, appending, and deletion |
 | **12/15/26** | `the_most_inefficient_2func_calc.py` | Created an intentionally inefficient calculator |
 | **12/18/26** | `bubble.py` | Experimented with Bubble Sorting + a stopwatch |
+| **12/20/26** | `tilapia_index_conversion.py` | A "feels-like" temperature conversion app from a tilapia to a human |
 
 ## SemVer
 
-- **Current version:** `v1.16.0`
-- **Latest update:** `12/18/26 Bubble Sort Test`
+- **Current version:** `v1.17.0`
+- **Latest update:** `12/20/26 Tilapia <--> Human Temperature Converter`
 
 SemVer categories used for this repository:
 
@@ -124,3 +125,5 @@ Each release below follows the repository's chronological update history. Minor 
 | 12/09/26 | Added function code tracing | Patch — documentation | **v1.14.1** |
 | 12/15/26 | Added inefficient calculator | Minor — added code | **v1.15.0** |
 | 12/18/26 | Added Bubble Sort and fixed sort bugs | Minor — new feature | **v1.16.0** |
+| 12/20/26 | Added a tilapia to human temperature converter | Minor — new feature | **v1.17.0** |
+

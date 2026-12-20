@@ -19,6 +19,13 @@ RESET_REVERSE = '\033[27m'
 RESET_HIDDEN = '\033[28m'
 RESET_STRIKETHROUGH = '\033[29m'
 
+# --- Copy-Pasteable ANSI Escape Codes ---
+
+RESET = '\033[0m'
+BOLD = '\033[1m'
+DIM = '\033[2m'
+ITALIC = '\033[3m'
+UNDERLINE = '\033[4m'
 BLACK = '\033[30m'
 DARK_GREY = "\033[90m"
 RED = '\033[31m'
@@ -29,7 +36,6 @@ BLUE = '\033[34m'
 MAGENTA = '\033[35m'
 CYAN = '\033[36m'
 WHITE = '\033[37m'
-DEFAULT_FG = '\033[39m'
 
 BRIGHT_BLACK = '\033[90m'
 BRIGHT_RED = '\033[91m'
@@ -94,7 +100,6 @@ print(f"{BLUE}Blue text{RESET}")
 print(f"{MAGENTA}Magenta text{RESET}")
 print(f"{CYAN}Cyan text{RESET}")
 print(f"{WHITE}White / Gray text{RESET}")
-print(f"{RED}Red text changed back to {DEFAULT_FG}default foreground color{RESET}")
 print()
 
 print("=== 4. HIGH-INTENSITY BRIGHT FOREGROUND COLORS (4-Bit) ===")

@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file. This projec
 
 For AP CSP tracking, refer to the [README.md](README.md) file.
 
+## [2026-12-20]
+### Added
+- `Python/misc/side-projects/tilapia_index_conversion.py`: a "feels-like" temperature conversion from a tilapia to a human using a bunch of inter and expolations.
+### Changed
+- Rearanged ANSI escape codes in `ANSI.py` to be easily copy-pasteable for future projects
+
 ## [2026-12-18]
 ### Added
 - `Python/misc/bubble.py`: experimentation with sorting algorithms, using bubble sort as the first test.
