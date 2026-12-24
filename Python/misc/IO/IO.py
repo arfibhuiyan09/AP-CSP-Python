@@ -1,6 +1,9 @@
 import os
 from pathlib import Path
 
+user_files_folder = Path(__file__).parent / "user_files"
+user_files_folder.mkdir(exist_ok=True)
+
 while True:
 
     file_mode = input("Do you want to read, write, append or remove a file? Or quit? ('r' OR 'w' OR 'a' OR 're' OR 'q'): ").lower().strip()
@@ -11,9 +14,7 @@ while True:
 
         file_name = input("Which file would you like to edit? ").strip()
         
-        # Finds the exact folder where this .py file lives
-        script_folder = Path(__file__).parent
-        file_path = script_folder / file_name
+        file_path = user_files_folder / file_name
 
         try:
             while not is_done:
@@ -38,8 +39,7 @@ while True:
     elif file_mode == "re":
         file_remove = input("Which file do you want to remove? ").strip()
 
-        script_folder = Path(__file__).parent
-        file_path = script_folder / file_remove
+        file_path = user_files_folder / file_remove
 
         try:
             os.remove(f"{file_path}")

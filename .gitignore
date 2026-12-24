@@ -46,3 +46,6 @@ Thumbs.db
 
 # files that need to be hidden because if the public sees it, it would be not good
 friday_login.txt
+
+# Files created by the IO program
+/Python/misc/IO/user_files/
