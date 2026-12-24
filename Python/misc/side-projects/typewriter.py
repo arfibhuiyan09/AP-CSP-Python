@@ -1,6 +1,8 @@
 import sys
 import time
 
+from ansi import BOLD, GREEN, RED, RESET, WHITE
+
 
 def my_program():
 
@@ -26,16 +28,20 @@ def my_program():
             * 240 WPM (0.050s delay per character - Standard fast pace)
             * 280 WPM (0.0429s delay per character - Quick typing)
             * 320 WPM (0.0375s delay per character - Very fast typing)
-        - Note: Entering text or any number outside this list will trigger an error 
-            and prompt you to start over.
+        - Enter 'custom' to specify a different positive whole-number speed.
 
         4. Repeat or Exit:
         - After the animation finishes, enter 'y' or 'yes' to animate a new word, 
             or 'n' or 'no' to exit the script.
 
-    (NEW 12/01/26)
-        - This script now allows users to change the speec of the typewriter from a pre-selected menu.
-        - This script also has robust input validations, ensuring the program does not easily crash.
+    Changelog:
+    v1.0.0 - 12/01/26 - Initial release
+
+    v1.1.0 - 12/01/26 - This script now allows users to change the speec of the typewriter from a pre-selected menu.
+                      - This script also has robust input validations, ensuring the program does not easily crash.
+
+    v1.2.0 - 12/24/26 - Added a "custom speed" functionality so it does not error anymore when a preset speed is not chosen anymore
+                      - Added ANSI Text Formatting
     """
 
 def effect(word, anim_speed):
@@ -45,31 +51,37 @@ def effect(word, anim_speed):
         delay = float(anim_speed_val)
         
         if delay < 0:
-            raise ValueError("Delay cannot be negative")
+            raise ValueError(f"{BOLD}{RED}Delay cannot be negative{RESET}")
 
         print()
         for char in word:
-            print(char, end="", flush=True)
+            print(f"{BOLD}{WHITE}{char}{RESET}", end="", flush=True)
             time.sleep(delay)
+
+        print(f"{BOLD}{GREEN}\nDone! ✔{RESET}")
 
         return True
 
     except ValueError:
-        print(f"ERROR 422: '{anim_speed}' is not a valid positive number. Please try again.\n")
+        print(f"{BOLD}{RED}ERROR 422: '{anim_speed}' is not a valid positive number. Please try again.{RESET}\n")
         return False
     except TypeError:
-        print(f"ERROR 404: '{anim_speed}' was not a valid option. Please try again.\n")
+        print(f"{BOLD}{RED}ERROR 404: '{anim_speed}' was not a valid option. Please try again.{RESET}\n")
         return False
 
     return True
 
 def speed(anim_speed):
+
+    custom_anim_speed_WPM = anim_speed
+
     SPEED_DICT = {
         160: 0.075,
         200: 0.06,
         240: 0.05,
         280: 0.0429,
-        320: 0.0375
+        320: 0.0375,
+        custom_anim_speed_WPM: 60 / (custom_anim_speed_WPM * 5)
     }
 
     anim_speed_val = SPEED_DICT.get(anim_speed)
@@ -84,8 +96,27 @@ while True:
             print(my_program.__doc__) 
 
         word = input("What word do you want to be animated in a typewriter style? ")
-        anim_speed = int(input("How fast do you want the animation to be in WPM? ('160', '200', '240', '280', '320') ").strip())
 
+        while True:
+            anim_speed = input(f"How fast do you want the animation to be in WPM? {BOLD}{WHITE}('160', '200', '240', '280', '320', 'custom'){RESET} ").strip().lower()
+
+            if anim_speed == "custom":
+                while True:
+                    try:
+                        anim_speed = int(input("Define your desired animation speed (int only!): ").strip())
+                        if anim_speed <= 0:
+                            raise ValueError
+                        break
+                    except ValueError:
+                        print(f"{BOLD}{RED}ERROR 401: enter a positive whole-number WPM. Try again.{RESET}\n")
+                break
+
+            if anim_speed in ["160", "200", "240", "280", "320"]:
+                anim_speed = int(anim_speed)
+                break
+
+            print(f"{BOLD}{RED}ERROR 404: Not a valid answer choice, Try again.{RESET}")
+            
 
         completion_status = effect(word, anim_speed)
         
@@ -99,6 +130,6 @@ while True:
                     print("oka")
                     sys.exit()
                 else:
-                    print(f"ERROR 404: '{choice}' was an invalid choice! Try again.\n")
+                    print(f"{BOLD}{RED}ERROR 404: '{choice}' was an invalid choice! Try again.{RESET}\n")
     except ValueError:
-            print("ERROR 400: you typed in a string when the program expected a integer. Try again.\n")
+            print(f"{BOLD}{RED}ERROR 400: you typed in a string when the program expected a integer. Try again.{RESET}\n")

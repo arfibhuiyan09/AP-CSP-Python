@@ -1,6 +1,8 @@
 # 12/15/26
 # calc that is bad at its job
 
+# v1.0.0 12/15/26
+
 import random
 import time
 

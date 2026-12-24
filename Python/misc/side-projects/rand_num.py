@@ -1,7 +1,11 @@
-# 10/04/26
+# 10/04/26 
+
+# v.1.2.0 (10/21/26)
 
 import random
 import sys
+
+from ansi import BOLD, GREEN, RESET
 
 """
 
@@ -20,15 +24,6 @@ Features:
     - Includes Binary, Bogo, and Linear search algorithms (NEW 10/10/26)
 
 """
-
-# -------------- CONSTANTS --------------
-
-# ANSI Color codes
-GREEN = '\033[32m'
-
-# Text styles
-BOLD = '\033[1m'
-RESET = '\033[0m'
 
 # -------------- SEARCHING ALGORITHMS --------------
 

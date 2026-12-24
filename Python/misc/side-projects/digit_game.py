@@ -1,26 +1,22 @@
-# 11/27/26
+# 11/27/26 v.1.0.0
 
 from functools import cache
 from sys import exit
 
-# --------------------- ANSI ------------------------
+from ansi import (
+    BLUE,
+    BOLD,
+    DARK_GREY,
+    GREEN,
+    ITALIC,
+    ORANGE,
+    RED,
+    RESET,
+    UNDERLINE,
+    WHITE,
+    YELLOW,
+)
 
-# --- Define the variables ---
-RESET = '\033[0m'
-
-BOLD = '\033[1m'
-ITALIC = '\033[3m'
-UNDERLINE = '\033[4m'
-
-RED = '\033[31m'
-ORANGE = "\033[38;2;255;165;0m"
-GREEN = '\033[32m'
-YELLOW = '\033[33m'
-BLUE = '\033[34m'
-DARK_GREY = "\033[90m"
-WHITE = '\033[37m'
-
-#---------------------------------------------------
 
 def digit_game(constant_name, constant_value):
 

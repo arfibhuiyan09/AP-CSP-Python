@@ -33,22 +33,14 @@ human to tilapia:
 
 """
 
+# 12/20/26
+
+# v.1.0.0 (12/20/26)
+
 import math
 
-# ----------ANSI-------------
+from ansi import BLUE, BOLD, CYAN, GREEN, ITALIC, ORANGE, RED, RESET, UNDERLINE, WHITE
 
-RESET = '\033[0m'
-BOLD = '\033[1m'
-ITALIC = '\033[3m'
-UNDERLINE = '\033[4m'
-RED = '\033[31m'
-ORANGE = "\033[38;2;255;165;0m"
-GREEN = '\033[32m'
-BLUE = '\033[34m'
-CYAN = '\033[36m'
-WHITE = '\033[37m'
-
-# ---------------------------
 
 def converter(temperature, choice):
     if choice == "t-h":

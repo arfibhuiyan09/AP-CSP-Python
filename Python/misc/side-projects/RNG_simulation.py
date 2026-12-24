@@ -1,3 +1,8 @@
+import random
+import time
+
+from ansi import BOLD, GREEN, ITALIC, RED, RESET, UNDERLINE, WHITE
+
 """RNG Simulation v1.0.1 // 12/23/26
 
 Changelog:
@@ -6,24 +11,6 @@ v1.0.1 - Fixed end-screen multiplier formatting, moved the roll_tier()
          function and tiers dictionary outside main(), and removed all
          references to "qe".
 """
-
-import random
-import time
-
-# ----------ANSI-------------
-
-RESET = '\033[0m'
-BOLD = '\033[1m'
-ITALIC = '\033[3m'
-UNDERLINE = '\033[4m'
-RED = '\033[31m'
-ORANGE = "\033[38;2;255;165;0m"
-GREEN = '\033[32m'
-BLUE = '\033[34m'
-CYAN = '\033[36m'
-WHITE = '\033[37m'
-
-# ---------------------------
 
 def roll_tier(min_mult, max_mult):
     new_multiplier = round(random.uniform(min_mult, max_mult),2)

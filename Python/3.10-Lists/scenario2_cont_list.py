@@ -17,18 +17,7 @@ import random
 import sys
 import time
 
-# -------------- CONSTANTS --------------
-
-# ANSI Color codes
-RED = '\033[31m'
-GREEN = '\033[32m'
-YELLOW = '\033[33m'
-
-# Text styles
-BOLD = '\033[1m'
-UNDERLINE = '\033[4m'
-ITALIC = '\033[3m'
-RESET = '\033[0m'
+from ansi import BOLD, GREEN, RED, RESET, UNDERLINE, YELLOW
 
 # -------------- FUNCTIONS --------------
 
@@ -81,7 +70,7 @@ def answer():
         ans = round(float(input(f"\nWhat do you respond with? ({YELLOW}WRITE ONLY NUMBER{RESET}) ")), 2) # rounds input float to 2 decimal places
         choice_arr.append(ans)
     except ValueError:
-        print(f"\nThat wasn't a valid number! You panicked and left the answer blank.")
+        print("\nThat wasn't a valid number! You panicked and left the answer blank.")
         choice_arr.append(0.0)
 
     # Branch 1a: Correct Answer

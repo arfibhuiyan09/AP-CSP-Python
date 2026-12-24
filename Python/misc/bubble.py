@@ -1,14 +1,11 @@
 #12/18/26
 
+# v.1.0.0 (12/18/26)
+
 import sys
 import time
 
-#-----------ANSI------------
-BOLD = '\033[1m'
-WHITE = '\033[37m'
-RED = '\033[31m'
-GREEN = '\033[32m'
-RESET = '\033[0m'
+from ansi import BOLD, GREEN, RED, RESET, WHITE
 
 
 def bubble_sort(sort_list):
