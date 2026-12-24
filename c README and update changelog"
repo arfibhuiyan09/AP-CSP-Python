@@ -1,0 +1,53 @@
+[1mdiff --git a/Python/misc/1) README.md b/Python/misc/1) README.md[m
+[1mdeleted file mode 100644[m
+[1mindex 8954c67..0000000[m
+[1m--- a/Python/misc/1) README.md[m	
+[1m+++ /dev/null[m
+[36m@@ -1,25 +0,0 @@[m
+[31m-# Python Miscellaneous Experiments[m
+[31m-[m
+[31m-This folder contains Python exercises and personal projects. It is primarily used to experiment with language features, algorithms, terminal formatting, and file handling.[m
+[31m-[m
+[31m-## Files[m
+[31m-[m
+[31m-| File | Description |[m
+[31m-| --- | --- |[m
+[31m-| `match.py` | A four-function calculator that uses Python's `match` statement. |[m
+[31m-| `raise.py` | An age-check script that demonstrates raising an exception. |[m
+[31m-| `ansi.py` | Examples of ANSI escape codes for text styles and terminal colors. |[m
+[31m-| `bubble.py` | A bubble sort implementation with input validation and timing. |[m
+[31m-| `test.py` | A small test script that prints "Hello, World!" after a delay. |[m
+[31m-[m
+[31m-## Subfolders[m
+[31m-[m
+[31m-- `IO/` contains scripts and text files for reading, writing, appending, and removing files.[m
+[31m-- `side-projects/` contains small projects created for personal use.[m
+[31m-[m
+[31m-## Experiment Log[m
+[31m-[m
+[31m-- `match` - September 26, 2026[m
+[31m-- `raise` - September 26, 2026[m
+[31m-- `ANSI` - September 30, 2026[m
+[31m-- `Bubble sort` - December 18, 2026[m
+[1mdiff --git a/changelog.md b/changelog.md[m
+[1mindex 011dbc7..1455972 100644[m
+[1m--- a/changelog.md[m
+[1m+++ b/changelog.md[m
+[36m@@ -7,7 +7,7 @@[m [mFor AP CSP tracking, refer to the [README.md](README.md) file.[m
+ ## [2026-12-23][m
+ ### Added[m
+ - [`Python/misc/side-projects/RNG_simulation.py`](Python/misc/side-projects/RNG_simulation.py): A text-based incremental game where you earn money manually and passively while buying tiered RNG multiplier crates to reach $100,000,000.[m
+[31m-- Created a folder ([`Python/misc/IO/user_files`](Python/misc/IO/user_files/))[m
+[32m+[m[32m- Created a gitignored folder `Python/misc/IO/user_files`.[m
+ ### Changed[m
+ - Added code in [`Python/misc/IO/IO.py`](Python/misc/IO/IO.py) for any new files outputted by the user to not appear in git pushes.[m
+ - Changed the entire `changelog.md` file to have hyperlinks directing to their respective files.[m
+[36m@@ -18,7 +18,7 @@[m [mFor AP CSP tracking, refer to the [README.md](README.md) file.[m
+ ### Added[m
+ - [`Python/misc/side-projects/tilapia_index_conversion.py`](Python/misc/side-projects/tilapia_index_conversion.py): a "feels-like" temperature conversion from a tilapia to a human using a bunch of inter and expolations.[m
+ ### Changed[m
+[31m-- Rearanged ANSI escape codes in [`ANSI.py`](Python/misc/ansi.py) to be easily copy-pasteable for future projects.[m
+[32m+[m[32m- Rearanged ANSI escape codes in [`ansi.py`](Python/misc/ansi.py) to be easily copy-pasteable for future projects.[m
+ [m
+ ## [2026-12-18][m
+ ### Added[m

@@ -7,7 +7,7 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 ## [2026-12-23]
 ### Added
 - [`Python/misc/side-projects/RNG_simulation.py`](Python/misc/side-projects/RNG_simulation.py): A text-based incremental game where you earn money manually and passively while buying tiered RNG multiplier crates to reach $100,000,000.
-- Created a folder ([`Python/misc/IO/user_files`](Python/misc/IO/user_files/))
+- Created a gitignored folder `Python/misc/IO/user_files`.
 ### Changed
 - Added code in [`Python/misc/IO/IO.py`](Python/misc/IO/IO.py) for any new files outputted by the user to not appear in git pushes.
 - Changed the entire `changelog.md` file to have hyperlinks directing to their respective files.
@@ -18,7 +18,7 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 ### Added
 - [`Python/misc/side-projects/tilapia_index_conversion.py`](Python/misc/side-projects/tilapia_index_conversion.py): a "feels-like" temperature conversion from a tilapia to a human using a bunch of inter and expolations.
 ### Changed
-- Rearanged ANSI escape codes in [`ANSI.py`](Python/misc/ansi.py) to be easily copy-pasteable for future projects.
+- Rearanged ANSI escape codes in [`ansi.py`](Python/misc/ansi.py) to be easily copy-pasteable for future projects.
 
 ## [2026-12-18]
 ### Added
