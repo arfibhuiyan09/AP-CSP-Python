@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file. This projec
 
 For AP CSP tracking, refer to the [README.md](README.md) file.
 
-## [2026-12-23] - Major Repo Update
+## [2026-12-24] - Major Repo Update
 ### Changed
 - Added code in [`Python/misc/side-projects/typewriter.py`](Python/misc/side-projects/typewriter.py) to allow the user to input a custom WPM speed to display the text, and added ANSI formatting in it --> `v.1.2.0`
 - Changed the code in ALL programs containing ANSI formatting to import the ansi.py file instead of declaring variables from ansi.py in the program

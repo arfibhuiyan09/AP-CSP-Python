@@ -67,4 +67,4 @@ Optional code is listed in the separate table below.
 | **12/23/26** | `RNG_simulation.py` | A incremental RNG simulation where the user attempts to get to 100M |
 | **12/24/26** | `typewriter.py` | Added Code to accept a custom WPM input |
 
-`last updated: 12/23/26`
+`last updated: 12/24/26`
