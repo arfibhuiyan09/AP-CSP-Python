@@ -8,6 +8,7 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 ### Changed
 - Added code in [`Python/misc/side-projects/typewriter.py`](Python/misc/side-projects/typewriter.py) to allow the user to input a custom WPM speed to display the text, and added ANSI formatting in it --> `v.1.2.0`
 - Changed the code in ALL programs containing ANSI formatting to import the ansi.py file instead of declaring variables from ansi.py in the program
+- Revamped the [README.md](README.md) file to show broader milestones, and quick links rather than detailed file summaries (that's what `changelog.md` is for)
 ### Removed
 - Removed the entire `Examples` section in the [ansi.py](ansi.py) file.
 
