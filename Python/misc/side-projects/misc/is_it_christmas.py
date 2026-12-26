@@ -1,10 +1,12 @@
 """Christmas Checker v1.2.0 // 12/25/26
 
 Changelog:
-v1.0.0 - Initial release - 12/25/26
-v1.0.1 - Fixed bug that hardcoded the script to only 2026 (12.25.26)
-v1.1.0 - Added a time_zone map to map the user's timezone to accurately determine if its christmas
-v1.2.0 - Added a input validation loop and try-except blocks that if the user enters a number like '12' it suggests to the user "did you mean '-12'?'"
+v1.0.0 - 12/25/26 - Initial release
+v1.0.1 - 12/25/26 - Fixed bug that hardcoded the script to only 2026 (12.25.26)
+v1.1.0 - 12/25/26 - Added a time_zone map to map the user's timezone to accurately determine if its christmas
+v1.2.0 - 12/25/26 - Added a input validation loop and try-except blocks that if the user enters a number like '12' it suggests to the user "did you mean '-12'?'"
+v1.2.1 - 12/25/26 - Added a small f-string displaying the current date if today is not chirstmas
+
 """
 
 from datetime import datetime
@@ -85,7 +87,7 @@ def main():
             if formatted_date == "12.25":
                 print("it is Christmas!")
             else:
-                print("is it not Christmas yet...")
+                print(f"is it not Christmas yet... Instead, it is currently {formatted_date}, NOT 12.25.")
             break
         except ZoneInfoNotFoundError:
             print("Sorry! That is an invalid UTC. Try again!")

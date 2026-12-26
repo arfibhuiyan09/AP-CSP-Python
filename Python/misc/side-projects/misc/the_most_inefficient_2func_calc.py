@@ -1,7 +1,9 @@
-# 12/15/26
-# calc that is bad at its job
+"""
+The Most Inefficient 2-Function Calculator v1.0.0 // 12/15/26
 
-# v1.0.0 12/15/26
+Changelog:
+v1.0.0 - 12/15/26 - Initial release
+"""
 
 import random
 import time

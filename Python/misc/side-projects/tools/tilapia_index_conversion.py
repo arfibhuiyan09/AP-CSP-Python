@@ -1,4 +1,15 @@
 """
+
+Digit Guessing Game v1.1.0 // 12/20/26
+
+Changelog:
+
+    v1.0.0 - 12/20/26 - Initial release
+
+    v1.1.0 - 12/26/26 - Added a Changelog to match typewriter.py for consistancy across the Repo
+
+-------------
+
 CONVERSION LOG:
 
 THIS IS BASED IN FAHRENHEIT
@@ -31,11 +42,8 @@ human to tilapia:
    A = min_A + A'(n-min_B)
    A = 45 + (55/75)(n-25)
 
+-------------
 """
-
-# 12/20/26
-
-# v.1.0.0 (12/20/26)
 
 import math
 

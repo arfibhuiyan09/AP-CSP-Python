@@ -3,13 +3,18 @@ import time
 
 from ansi import BOLD, GREEN, ITALIC, RED, RESET, UNDERLINE, WHITE
 
-"""RNG Simulation v1.0.1 // 12/23/26
+"""
+RNG Simulation v1.0.2 // 12/23/26
 
 Changelog:
-v1.0.0 - Initial release - 12/23/26
-v1.0.1 - Fixed end-screen multiplier formatting, moved the roll_tier()
-         function and tiers dictionary outside main(), and removed all
-         references to "qe".
+    v1.0.0 - 12/23/26 - Initial release
+
+    v1.0.1 - 12/23/26 - Fixed end-screen multiplier formatting
+                      - Moved the roll_tier() function and tiers dictionary outside main()
+                      - Removed all references to "qe"
+
+    v1.0.2 - 12/26/26 - Changed the name to stay consistant with the other programs in Terminal-Games/
+                      - Revamped the Changelog to match typewriter.py for consistancy across the Repo
 """
 
 def roll_tier(min_mult, max_mult):

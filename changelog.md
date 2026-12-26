@@ -4,35 +4,59 @@ All notable changes to this project will be documented in this file. This projec
 
 For AP CSP tracking, refer to the [README.md](README.md) file.
 
+## [2026-12-26] - Major Repo Update
+### Added
+- [`Python/misc/side-projects/terminal-games`](Python/misc/side-projects/terminal-games): A folder only for terminal games
+  - [`digit_game.py`](Python/misc/side-projects/terminal-games/digit_game.py) --> `v.1.1.0`
+  - [`rand_num.py`](Python/misc/side-projects/terminal-games/rand_num.py) --> `v.1.2.0`
+  - [`rng_simulation.py`](Python/misc/side-projects/terminal-games/rng_simulation.py) --> `v.1.0.2`
+- [`Python/misc/side-projects/tools`](Python/misc/side-projects/tools): A folder only for calculations and utilies
+  - [`random_riddles.py`](Python/misc/side-projects/tools/random_riddles.py)
+  - [`tilapia_index_conversion.py`](Python/misc/side-projects/tools/tilapia_index_conversion.py) --> `v.1.1.0`
+- [`Python/misc/side-projects/ui-helper`](Python/misc/side-projects/ui-helper): A folder only scripts that help stylise or format text
+  - [`ansi.py`](Python/misc/side-projects/ui-helper/ansi.py)
+  - [`typewriter.py`](Python/misc/side-projects/ui-helper/typewriter.py) --> `v.1.3.0`
+- [`Python/misc/side-projects/misc`](Python/misc/side-projects/misc): Anything that doesnt fit the categories above
+  - [`is_it_christmas.py`](Python/misc/side-projects/misc/is_it_christmas.py) --> `v.1.2.0`
+  - [`the_most_inefficient_2func_calc.py`](Python/misc/side-projects/misc/the_most_inefficient_2func_calc.py) --> `v.1.0.0`
+
+### Changed
+- Renamed `Python/misc/side-projects/RNG_simulation.py` --> [`Python/misc/side-projects/terminal-games/rng_simulation.py`](Python/misc/side-projects/terminal-games/rng_simulation.py) to maintain naming consistancy in the folder --> `v.1.0.2`
+- Edited [`Python/misc/side-projects/ui-helper/typewriter.py`](Python/misc/side-projects/ui-helper/typewriter.py) to make the `type_effect(text, WPM)` function versatile to any script --> `v.1.3.0`
+    - Tested it with [`digit_game.py`](Python/misc/side-projects/terminal-games/digit_game.py)
+- Revamped or Added Docstring Changelogs to each script in [`Python/misc/side-projects`](Python/misc/side-projects)
+- Fixed the inconsistant filepaths in `changelog.md`
+- Updated [`Python/misc/README.md`](Python/misc/README.md) to be updated (12/26/26)
+
 ## [2026-12-25]
 ### Added
-- [`Python/misc/side-projects/is_it_christmas.py`](Python/misc/side-projects/is_it_christmas.py): A binary script to determine whether it is Christmas or not. --> `v.1.2.0`
+- [`Python/misc/side-projects/misc/is_it_christmas.py`](Python/misc/side-projects/misc/is_it_christmas.py): A binary script to determine whether it is Christmas or not. --> `v.1.2.0`
 ### Changed
 - Renamed `Python/misc/IO` and `Python/misc/IO/IO.py` --> [`Python/misc/File_IO`](Python/misc/File_IO) and [`Python/misc/File_IO/File_IO.py`](Python/misc/File_IO/File_IO.py) respectively
 
 ## [2026-12-24] - Major Repo Update
 ### Changed
-- Added code in [`Python/misc/side-projects/typewriter.py`](Python/misc/side-projects/typewriter.py) to allow the user to input a custom WPM speed to display the text, and added ANSI formatting in it --> `v.1.2.0`
+- Added code in [`Python/misc/side-projects/ui-helper/typewriter.py`](Python/misc/side-projects/ui-helper/typewriter.py) to allow the user to input a custom WPM speed to display the text, and added ANSI formatting in it --> `v.1.2.0`
 - Changed the code in ALL programs containing ANSI formatting to import the ansi.py file instead of declaring variables from ansi.py in the program
 - Revamped the [README.md](README.md) file to show broader milestones, and quick links rather than detailed file summaries (that's what `changelog.md` is for)
 ### Removed
-- Removed the entire `Examples` section in the [ansi.py](ansi.py) file.
+- Removed the entire `Examples` section in the [ansi.py](Python/misc/side-projects/ui-helper/ansi.py) file.
 
 ## [2026-12-23]
 ### Added
-- [`Python/misc/side-projects/RNG_simulation.py`](Python/misc/side-projects/RNG_simulation.py): A text-based incremental game where you earn money manually and passively while buying tiered RNG multiplier crates to reach $100,000,000. --> `v.1.0.1`
+- [`Python/misc/side-projects/terminal-games/rng_simulation.py`](Python/misc/side-projects/terminal-games/rng_simulation.py): A text-based incremental game where you earn money manually and passively while buying tiered RNG multiplier crates to reach $100,000,000. --> `v.1.0.1`
 - Created a gitignored folder `Python/misc/IO/user_files`.
 ### Changed
-- Added code in [`Python/misc/IO/IO.py`](Python/misc/IO/IO.py) for any new files outputted by the user to not appear in git pushes.
+- Added code in [`Python/misc/File_IO/File_IO.py`](Python/misc/File_IO/File_IO.py) for any new files outputted by the user to not appear in git pushes.
 - Changed the entire `changelog.md` file to have hyperlinks directing to their respective files.
 ### Removed
 - Removed the entire `SemVer` section in the [README.md](README.md) file.
 
 ## [2026-12-20]
 ### Added
-- [`Python/misc/side-projects/tilapia_index_conversion.py`](Python/misc/side-projects/tilapia_index_conversion.py): a "feels-like" temperature conversion from a tilapia to a human using a bunch of inter and expolations. --> `v.1.0.0`
+- [`Python/misc/side-projects/tools/tilapia_index_conversion.py`](Python/misc/side-projects/tools/tilapia_index_conversion.py): a "feels-like" temperature conversion from a tilapia to a human using a bunch of inter and expolations. --> `v.1.0.0`
 ### Changed
-- Rearanged ANSI escape codes in [`ansi.py`](Python/misc/ansi.py) to be easily copy-pasteable for future projects.
+- Rearanged ANSI escape codes in [`ansi.py`](Python/misc/side-projects/ui-helper/ansi.py) to be easily copy-pasteable for future projects.
 
 ## [2026-12-18]
 ### Added
@@ -40,7 +64,7 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 
 ## [2026-12-15]
 ### Added
-- [`Python/misc/side-projects/the_most_inefficient_2func_calc.py`](Python/misc/side-projects/the_most_inefficient_2func_calc.py): an intentionally inefficient terminal calculator for addition and subtraction using two functions. --> `v.1.0.0`
+- [`Python/misc/side-projects/misc/the_most_inefficient_2func_calc.py`](Python/misc/side-projects/misc/the_most_inefficient_2func_calc.py): an intentionally inefficient terminal calculator for addition and subtraction using two functions. --> `v.1.0.0`
 
 ## [2026-12-09]
 ### Changed
@@ -48,13 +72,13 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 
 ## [2026-12-04]
 ### Added
-- Tested file I/O in [`Python/misc/IO`](Python/misc/IO/) with [`IO.py`](Python/misc/IO/IO.py) including reading, writing, appending, and deleting.
-### Deleted
+- Tested file I/O in [`Python/misc/File_IO`](Python/misc/File_IO/) with [`File_IO.py`](Python/misc/File_IO/File_IO.py) including reading, writing, appending, and deleting.
+### Removed
 - Removed `Python/misc/side-projects/totally_a_normal_calculator.py`.
 
 ## [2026-12-01]
 ### Added
-- Added a customizable, pre-selected speed feature to [`Python/misc/side-projects/typewriter.py`](Python/misc/side-projects/typewriter.py) --> `v.1.1.0`.
+- Added a customizable, pre-selected speed feature to [`Python/misc/side-projects/ui-helper/typewriter.py`](Python/misc/side-projects/ui-helper/typewriter.py) --> `v.1.1.0`.
 
 ## [2026-11-30]
 ### Changed
@@ -62,9 +86,9 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 
 ## [2026-11-27]
 ### Added
-- [`Python/misc/side-projects/digit_game.py`](Python/misc/side-projects/digit_game.py): a constant digit-guessing game for constants like pi, e, phi, root 2, etc. --> `v.1.0.0`
+- [`Python/misc/side-projects/terminal-games/digit_game.py`](Python/misc/side-projects/terminal-games/digit_game.py): a constant digit-guessing game for constants like pi, e, phi, root 2, etc. --> `v.1.0.0`
 ### Changed
-- Added orange and dark grey to the ANSI directory in [`Python/misc/ansi.py`](Python/misc/ansi.py).
+- Added orange and dark grey to the ANSI directory in [`Python/misc/side-projects/ui-helper/ansi.py`](Python/misc/side-projects/ui-helper/ansi.py).
 
 ## [2026-11-25]
 ### Changed
@@ -128,17 +152,17 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 
 ## [2026-10-21]
 ### Changed
-- Updated [`Python/misc/side-projects/rand_num.py`](Python/misc/side-projects/rand_num.py) to lower print verbosity and increase algorithm performance. --> `v.1.2.0`
+- Updated [`Python/misc/side-projects/terminal-games/rand_num.py`](Python/misc/side-projects/terminal-games/rand_num.py) to lower print verbosity and increase algorithm performance. --> `v.1.1.1`
 
 ## [2026-10-20]
-### Fixed
+### Changed
 - Corrected syntax on broken code blocks inside [`notes/AP-CSP-Notes-Q1.md`](notes/AP-CSP-Notes-Q1.md).
 
 ## [2026-10-16]
 ### Added
 - [`notes/AP-CSP-Notes-Q2.md`](notes/AP-CSP-Notes-Q2.md) to start tracking second-quarter concepts.
 ### Changed
-- Renamed `notes/AP-CSP-Notes.md` → [`notes/AP-CSP-Notes-Q1.md`](notes/AP-CSP-Notes-Q1.md) to split lecture tracking by quarter for better readability.
+- Renamed `notes/AP-CSP-Notes.md` --> [`notes/AP-CSP-Notes-Q1.md`](notes/AP-CSP-Notes-Q1.md) to split lecture tracking by quarter for better readability.
 
 ## [2026-10-15]
 ### Changed
@@ -154,7 +178,7 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 
 ## [2026-10-10]
 ### Changed
-- Updated [`Python/misc/side-projects/rand_num.py`](Python/misc/side-projects/rand_num.py) with custom search implementations (Binary, Linear, and Bogo search). --> `v.1.1.0`
+- Updated [`Python/misc/side-projects/terminal-games/rand_num.py`](Python/misc/side-projects/terminal-games/rand_num.py) with custom search implementations (Binary, Linear, and Bogo search). --> `v.1.1.0`
 
 ## [2026-10-07]
 ### Changed
@@ -166,14 +190,14 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 
 ## [2026-10-05]
 ### Added
-- [`Python/misc/side-projects/typewriter.py`](Python/misc/side-projects/typewriter.py) to experiment with time delays and standard stream parameters. --> `v.1.0.0`
+- [`Python/misc/side-projects/ui-helper/typewriter.py`](Python/misc/side-projects/ui-helper/typewriter.py) to experiment with time delays and standard stream parameters. --> `v.1.0.0`
 ### Changed
-- Fixed [`Python/misc/side-projects/rand_num.py`](Python/misc/side-projects/rand_num.py) by removing one space in a `for` loop --> `v.1.0.1`
+- Fixed [`Python/misc/side-projects/terminal-games/rand_num.py`](Python/misc/side-projects/terminal-games/rand_num.py) by removing one space in a `for` loop --> `v.1.0.1`
 
 ## [2026-10-04]
 ### Added
 - Created [`Python/misc/side-projects/`](Python/misc/side-projects/) workspace directory.
-- Created [`Python/misc/side-projects/rand_num.py`](Python/misc/side-projects/rand_num.py), which lets users play a higher/lower number-guessing game or generate random numbers within custom bounds, then return to the menu or quit. --> `v.1.0.0`
+- Created [`Python/misc/side-projects/terminal-games/rand_num.py`](Python/misc/side-projects/terminal-games/rand_num.py), which lets users play a higher/lower number-guessing game or generate random numbers within custom bounds, then return to the menu or quit. --> `v.1.0.0`
 ### Changed
 - Updated `3.10 Lists/scenario2_cont_list.py` to include functional docstrings.
 

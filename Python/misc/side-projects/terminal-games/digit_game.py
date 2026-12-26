@@ -16,6 +16,16 @@ from ansi import (
     WHITE,
     YELLOW,
 )
+from typewriter import type_effect
+
+"""
+Digit Guessing Game v1.1.0 // 11/27/26
+
+Changelog:
+    v1.0.0 - 10/04/26 - Initial release
+
+    v1.1.0 - 12/26/26 - Added a Changelog to match typewriter.py for consistancy across the Repo
+"""
 
 
 def digit_game(constant_name, constant_value):
@@ -64,7 +74,9 @@ def digit_game(constant_name, constant_value):
 
             # if correct, print correct, add 1 to counter, and append user_guess in the user_history list
             if user_guess == int(constant_value[counter]):
-                print(f"{GREEN}correct!\n{RESET}")
+                prompt = f"{GREEN}correct!\n{RESET}"
+                type_effect(prompt,250)
+
                 counter += 1
                 user_history.append(user_guess)
 
@@ -74,14 +86,17 @@ def digit_game(constant_name, constant_value):
                 print(f"{RED}{UNDERLINE}{BOLD}WRONG.{RESET} You have {lives} lives now.\n")
 
             if lives == 0:
-                print(f"{RED}{UNDERLINE}{BOLD}WRONG; GAME OVER...{RESET} \nit was {GREEN}{BOLD}{constant_value[counter]}{RESET}... \nYou have answered {BOLD}{counter}{RESET} out of {BOLD}{len(constant_value)}{RESET} digits... {BOLD}({round((counter/len(constant_value))*100, 2)}%){RESET}")
-                print(f"these are the correct digits you entered: {WHITE}{BOLD}{user_history}{RESET}\n")
+                prompt = f"{RED}{UNDERLINE}{BOLD}WRONG; GAME OVER...{RESET} \nit was {GREEN}{BOLD}{constant_value[counter]}{RESET}... \nYou have answered {BOLD}{counter}{RESET} out of {BOLD}{len(constant_value)}{RESET} digits... {BOLD}({round((counter/len(constant_value))*100, 2)}%){RESET}"
+                type_effect(prompt,250)
+                prompt = f"these are the correct digits you entered: {WHITE}{BOLD}{user_history}{RESET}\n"
+                type_effect(prompt,250)
         except ValueError:
             print(f"ERROR: {ITALIC}{RED}'{user_guess}'{RESET} was an invalid query. {RED}Try again!{RESET}")
 
     #print congratulatory message if the user somehow enters all of the digits
     if counter == len(constant_value):
-        print(f"Wow, {ORANGE}{BOLD}you did it somehow{RESET}——{GREEN}{BOLD}good job! 🔥🔥🔥🔥{RESET}")
+        prompt = f"Wow, {ORANGE}{BOLD}you did it somehow{RESET}——{GREEN}{BOLD}good job! 🔥🔥🔥🔥{RESET}"
+        type_effect(prompt,250)
         
 
 while True:

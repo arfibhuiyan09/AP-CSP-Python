@@ -23,6 +23,18 @@ Features:
     - Includes a replay system
     - Includes Binary, Bogo, and Linear search algorithms (NEW 10/10/26)
 
+RNG Simulation v1.2.0 // 12/23/26
+
+Changelog:
+    v1.0.0 - 10/04/26 - Initial release
+
+    v1.0.1 - 10/05/26 - Fixed a logic error by removing one space in a for loop
+
+    v1.1.0 - 10/10/26 - Added custom search algorithms (Binary, Linear, and Bogo search)
+
+    v1.1.1 - 10/21/26 - Lowed print verbosity and increase algorithm performance
+
+    v1.2.0 - 12/26/26 - Added a Changelog to match typewriter.py for consistancy across the Repo
 """
 
 # -------------- SEARCHING ALGORITHMS --------------
