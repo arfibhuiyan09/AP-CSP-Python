@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file. This projec
 
 For AP CSP tracking, refer to the [README.md](README.md) file.
 
+## [2026-12-25]
+### Added
+- [`Python/misc/side-projects/is_it_christmas.py`](Python/misc/side-projects/is_it_christmas.py): A binary script to determine whether it is Christmas or not. --> `v.1.2.0`
+### Changed
+- Renamed `Python/misc/IO` and `Python/misc/IO/IO.py` --> [`Python/misc/File_IO`](Python/misc/File_IO) and [`Python/misc/File_IO/File_IO.py`](Python/misc/File_IO/File_IO.py) respectively
+
 ## [2026-12-24] - Major Repo Update
 ### Changed
 - Added code in [`Python/misc/side-projects/typewriter.py`](Python/misc/side-projects/typewriter.py) to allow the user to input a custom WPM speed to display the text, and added ANSI formatting in it --> `v.1.2.0`
