@@ -25,8 +25,8 @@ Wow! its a Codespace!
 | **11/18–25/26** | Assessments | Q2 test corrections |
 | **11/30–12/09/26** | **3.8–3.9 Loops & Algorithms** | `for` loops, functions, and code tracing |
 
-### Side Project Highlights
-* **Games & Simulations:** `rand_num.py`, `digit_game.py`, `RNG_simulation.py`
-* **Algorithms & Utilities:** `bubble.py`, `typewriter.py`, `tilapia_index_conversion.py`, `the_most_inefficient_2func_calc.py`, `ansi.py`, and `IO.py`
+### Side Project Standouts
+* **Games & Simulations:** `rand_num.py`, `digit_game.py`, `RNG_simulation.py`, `powerball_simulation.py`
+* **Algorithms & Utilities:** `bubble.py`, `typewriter.py`, `tilapia_index_conversion.py`, `ansi.py`, and `IO.py`
 
 `last updated: 12/24/26`

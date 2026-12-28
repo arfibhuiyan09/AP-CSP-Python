@@ -4,9 +4,15 @@ All notable changes to this project will be documented in this file. This projec
 
 For AP CSP tracking, refer to the [README.md](README.md) file.
 
-## [2026-12-25]
+## [2026-12-28]
+### Changed
+- Fixed several bugs that inaccurately represented powerball odds in [`Python/misc/side-projects/terminal-games/powerball_simulation.py`](Python/misc/side-projects/terminal-games/powerball_simulation.py) alongside adding better input-validation (via raising negative ticket inputs), adding a stopwatch, and adding ANSI formatting. --> `v.1.1.0`
+- Added [`Python/misc/side-projects/terminal-games/powerball_simulation.py`](Python/misc/side-projects/terminal-games/powerball_simulation.py) to the "side-project standouts" list in [README.md](README.md)
+### Removed
+- Removed [`the_most_inefficient_2func_calc.py`](Python/misc/side-projects/misc/the_most_inefficient_2func_calc.py) from the "side-project standouts" list in [README.md](README.md)
+## [2026-12-27]
 ### Added
-- - [`Python/misc/side-projects/terminal-games/powerball_simulation.py`](Python/misc/side-projects/terminal-games/powerball_simulation.py): A script that simulates n amount of tickets and checks whether you win or not. (HAS BUGS, NEED FIXING)--> `v.1.0.0`
+- [`Python/misc/side-projects/terminal-games/powerball_simulation.py`](Python/misc/side-projects/terminal-games/powerball_simulation.py): A script that simulates n amount of tickets and checks whether you win or not. (HAS BUGS, NEED FIXING)--> `v.1.0.0`
 
 ## [2026-12-26] - Major Repo Update
 ### Added
