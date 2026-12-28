@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file. This projec
 
 For AP CSP tracking, refer to the [README.md](README.md) file.
 
+## [2026-12-25]
+### Added
+- - [`Python/misc/side-projects/terminal-games/powerball_simulation.py`](Python/misc/side-projects/terminal-games/powerball_simulation.py): A script that simulates n amount of tickets and checks whether you win or not. (HAS BUGS, NEED FIXING)--> `v.1.0.0`
+
 ## [2026-12-26] - Major Repo Update
 ### Added
 - [`Python/misc/side-projects/terminal-games`](Python/misc/side-projects/terminal-games): A folder only for terminal games
