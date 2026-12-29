@@ -6,7 +6,7 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 
 ## [2026-12-28]
 ### Changed
-- Fixed several bugs that inaccurately represented powerball odds in [`Python/misc/side-projects/terminal-games/powerball_simulation.py`](Python/misc/side-projects/terminal-games/powerball_simulation.py) alongside adding better input-validation (via raising negative ticket inputs), adding a stopwatch, and adding ANSI formatting. --> `v.1.1.0`
+- Fixed several bugs that inaccurately represented powerball odds in [`Python/misc/side-projects/tools/powerball_simulation.py`](Python/misc/side-projects/tools/powerball_simulation.py) alongside adding better input-validation (via raising negative ticket inputs), adding a stopwatch, and adding ANSI formatting. --> `v.1.1.0`
 - Added [`Python/misc/side-projects/terminal-games/powerball_simulation.py`](Python/misc/side-projects/terminal-games/powerball_simulation.py) to the "side-project standouts" list in [README.md](README.md)
 ### Removed
 - Removed [`the_most_inefficient_2func_calc.py`](Python/misc/side-projects/misc/the_most_inefficient_2func_calc.py) from the "side-project standouts" list in [README.md](README.md)
