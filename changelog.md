@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file. This projec
 
 For AP CSP tracking, refer to the [README.md](README.md) file.
 
+## [2026-12-29]
+### Added
+- [`Python/misc/side-projects/terminal-games/wordle.py`](Python/misc/side-projects/terminal-games/wordle.py): WIP, built the foundation
+
 ## [2026-12-28]
 ### Changed
 - Fixed several bugs that inaccurately represented powerball odds in [`Python/misc/side-projects/tools/powerball_simulation.py`](Python/misc/side-projects/tools/powerball_simulation.py) alongside adding better input-validation (via raising negative ticket inputs), adding a stopwatch, and adding ANSI formatting. --> `v.1.1.0`
