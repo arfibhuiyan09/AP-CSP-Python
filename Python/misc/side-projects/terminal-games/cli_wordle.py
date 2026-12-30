@@ -1,8 +1,13 @@
 """
-CLI-Wordle v1.0.0 // 12/30/26
+CLI-Wordle v1.0.1 // 12/30/26
 
 Changelog:
     v1.0.0 - 12/30/26 - Initial release
+
+    v1.0.1 - 12/30/26 - Fixed bugs regarding crashing when offline
+                            - Added flags (api_online, is_valid) to guide the code to specific sections
+                            - Wrapped a try-except block around the API request to verify words incase connection ceases midway through
+                      - Added comments around 'hard-to-understand' blocks of code
 """
 
 import random
@@ -23,6 +28,7 @@ class NotAWordError(Exception):
     pass
 
 try:
+    # gets 1000 words from datamuse to put it in the WORDS list
     response = requests.get(
         "https://api.datamuse.com/words",
         params={"sp": "?????", "max": 1000},
@@ -31,16 +37,20 @@ try:
     response.raise_for_status()
     data = response.json()
 
+    # puts words from datamuse in WORDS[] lowercased, and if the words are strictly letters
     WORDS = [
         entry["word"].lower()
         for entry in data
         if entry["word"].isalpha()
     ]
 
+    api_online = True
     print("Connected to the Datamuse Word API ✅\n")
 
+# if theres no internet, or the server is offline, use the preset WORDS list
 except requests.exceptions.RequestException:
     print("Could not reach the Datamuse Word API ❌; using the default word list.")
+    api_online = False
 
     WORDS = [
         "about", "above", "actor", "acute", "admit", "adopt", "adult", "after", "again", "agent",
@@ -121,18 +131,30 @@ def main(win, lives):
             if not answer.isalpha():
                 raise CharTypeError("ERROR: You can not enter a word that has non-letter characters. Try again!\n")
 
-            response = requests.get(
-                "https://api.datamuse.com/words",
-                params={"sp": answer, "max": 1},
-                timeout=3,
-            )
-            response.raise_for_status()
+            # if the API is online (eg. can recieve and send data), use the API to verify words
+            if api_online:
+                # check for an API error, including network or HTTP failures.
+                try:
+                    response = requests.get(
+                        "https://api.datamuse.com/words",
+                        params={"sp": answer, "max": 1},
+                        timeout=3,
+                    )
+                    response.raise_for_status()
+                    data = response.json()
+                    is_valid = bool(data and data[0]["word"] == answer)
 
-            data = response.json()
-            if not data or data[0]["word"] != answer:
+                # if the API goes offline mid-code, activate this block
+                except requests.exceptions.RequestException:
+                    is_valid = answer in WORDS
+            # if the API is offline (eg. can't recieve and send data), use the preset WORDS list to verify words       
+            else:
+                is_valid = answer in WORDS
+
+            # if the word isn't valid, it's not a real world.
+            if not is_valid:
                 raise NotAWordError(f"ERROR: You must enter in a real english word, not '{answer}'. Try again!\n")
-
-
+            
             letter_counts = {}
 
             for letter in mystery_word:

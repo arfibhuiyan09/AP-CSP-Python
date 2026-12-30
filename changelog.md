@@ -6,7 +6,7 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 
 ## [2026-12-30]
 ### Added
-- Released [`Python/misc/side-projects/terminal-games/cli_wordle.py`](Python/misc/side-projects/terminal-games/cli_wordle.py) as a functional CLI-Wordle app that features custom error-handling (via `raise`) and Datamuse API integration (supporting up to 1,000 generated words, real-word validation, and an offline fallback list). --> `v.1.0.0`
+- Released [`Python/misc/side-projects/terminal-games/cli_wordle.py`](Python/misc/side-projects/terminal-games/cli_wordle.py) as a functional CLI-Wordle app that features custom error-handling (via `raise`) and Datamuse API integration (supporting up to 1,000 generated words, real-word validation, and an offline fallback list). --> `v.1.0.1`
 - Added [`Python/misc/side-projects/terminal-games/cli_wordle.py`](Python/misc/side-projects/terminal-games/cli_wordle.py) to the "side-project standouts" list in [README.md](README.md)
 ### Changed
 - Renamed `wordle.py` to [`cli_wordle.py`](Python/misc/side-projects/terminal-games/cli_wordle.py)
