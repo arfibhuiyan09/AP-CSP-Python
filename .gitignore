@@ -49,3 +49,6 @@ friday_login.txt
 
 # Files created by the IO program
 /Python/misc/IO/user_files/
+
+# Misc files
+/Python/misc/test.py

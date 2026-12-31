@@ -8,15 +8,20 @@ Changelog:
                             - Added flags (api_online, is_valid) to guide the code to specific sections
                             - Wrapped a try-except block around the API request to verify words incase connection ceases midway through
                       - Added comments around 'hard-to-understand' blocks of code
+    
+    v1.1.0 - 12/30/26 - Added a modular API hint system (imports/hints.py) using Datamuse definitions
+                      - Filtered startup API words by frequency (md=f > 5.0) to remove obscure words
+                      - Added 'create' mode to let players set a custom mystery word
+                      - Refactored input checks into a reusable input_validation() function and consolidated exception handling
+
 """
 
 import random
 import sys
 
 import requests
+from imports.hints import APIOfflineError, InsufficientHintError, hint_algorithm
 
-win = False
-lives = 5
 
 class WordLengthError(Exception):
     pass
@@ -27,22 +32,41 @@ class CharTypeError(Exception):
 class NotAWordError(Exception):
     pass
 
+
+win = False
+lives = 5
+hints = 2
+iterations = 0
+
+def input_validation(answer):
+
+    if len(answer) != 5:
+    
+        if len(answer) > 5:
+            noun = "more than"
+        else:
+            noun = "less than"
+
+        raise WordLengthError(f"ERROR: You can not enter a word that has {noun} 5 letters. Try again!\n")
+
+    if not answer.isalpha():
+        raise CharTypeError("ERROR: You can not enter a word that has non-letter characters. Try again!\n")
+
 try:
     # gets 1000 words from datamuse to put it in the WORDS list
     response = requests.get(
         "https://api.datamuse.com/words",
-        params={"sp": "?????", "max": 1000},
+        params={"sp": "?????", "max": 1000, "md": "f"},
         timeout=3,
     )
     response.raise_for_status()
     data = response.json()
 
-    # puts words from datamuse in WORDS[] lowercased, and if the words are strictly letters
-    WORDS = [
-        entry["word"].lower()
-        for entry in data
-        if entry["word"].isalpha()
-    ]
+    # puts words from datamuse in WORDS[] lowercased, if the words are strictly letters, and if they are somewhat common
+    WORDS = []
+    for entry in data:
+        if (entry["word"].isalpha() and "tags" in entry) and (float(entry["tags"][0].split(":")[1]) > 5.0):
+            WORDS.append(entry["word"].lower())
 
     api_online = True
     print("Connected to the Datamuse Word API ✅\n")
@@ -109,27 +133,35 @@ except requests.exceptions.RequestException:
     ]
 
 
-def main(win, lives):
+def main(win, lives, hints, iterations):
 
     mystery_word = random.choice(WORDS)
+    # mystery_word = "would"
 
     while not win:
         feedback_list = ["⬛", "⬛", "⬛", "⬛", "⬛"]
 
         try:
-            answer = input(f"Try to guess the mysterious 5-letter word. You have {lives} lives left. ").lower().strip()
+            prompt = (
+                f"Guess the 5-letter word ({lives} lives left | "
+                f"type hint for a clue, remaining hints available: {hints} | "
+                "or type create if you want to create your own wordle): "
+            )
 
-            if len(answer) != 5:
-                    
-                if len(answer) > 5:
-                    noun = "more than"
-                else:
-                    noun = "less than"
+            answer = input(prompt).lower().strip()
 
-                raise WordLengthError(f"ERROR: You can not enter a word that has {noun} 5 letters. Try again!\n")
+            # HINT
 
-            if not answer.isalpha():
-                raise CharTypeError("ERROR: You can not enter a word that has non-letter characters. Try again!\n")
+            if answer in ("h", "hint", "clue"):
+                hints, iterations = hint_algorithm(mystery_word, hints, iterations)
+                continue
+
+            if answer in ("c", "create"):
+                mystery_word = input("What do you want the word to be? ").lower().strip()
+                input_validation(mystery_word)
+                continue
+
+            input_validation(answer)
 
             # if the API is online (eg. can recieve and send data), use the API to verify words
             if api_online:
@@ -147,7 +179,7 @@ def main(win, lives):
                 # if the API goes offline mid-code, activate this block
                 except requests.exceptions.RequestException:
                     is_valid = answer in WORDS
-            # if the API is offline (eg. can't recieve and send data), use the preset WORDS list to verify words       
+            # if the API is offline (eg. can't recieve and send data), use the preset WORDS list to verify words
             else:
                 is_valid = answer in WORDS
 
@@ -196,13 +228,14 @@ def main(win, lives):
             if lives == 0 and not win:
 
                 while True:
-                    play_again = input(f"You Lost... the answer was {mystery_word}... Would you like to try again? (y/n)").lower().strip()
+                    play_again = input(f"You Lost... the answer was {mystery_word}... Would you like to try again? (y/n) ").lower().strip()
                     if play_again in ['y', 'yes']:
 
                         lives = 5
+                        hints = 2
                         win = False
 
-                        main(win, lives)
+                        main(win, lives, hints)
 
                         return
                     elif play_again in ['n', 'no']:
@@ -210,13 +243,11 @@ def main(win, lives):
                     else:
                         print(f"ERROR: '{play_again}' was not a valid response. Try again.\n")
 
-        except WordLengthError as error:
-                print(error)
-        except CharTypeError as error:
-                print(error)
-        except NotAWordError as error:
-                print(error)
+        except (WordLengthError, CharTypeError, NotAWordError, InsufficientHintError, APIOfflineError) as error:
+            print(error)
+
+
 
 
 if __name__ == "__main__":
-    main(win, lives)
+    main(win, lives, hints, iterations)
