@@ -1,5 +1,5 @@
 """
-CLI-Wordle v1.2.0 // 12/30/26
+CLI-Wordle v1.2.1 // 12/30/26
 
 Changelog:
     v1.0.0 - 12/30/26 - Initial release
@@ -20,6 +20,9 @@ Changelog:
                                 - ALLOWED_GUESSES[] has 12,504 words
                       - Prevented script recursion after losing by removing the recalling of the main() function
                       - Added ANSI text formatting via ansi.py
+
+    v1.2.1 - 12/31/26 - Removed all global variables and parameters in the main(), instead putting all the variables inside the main() function
+                      - Readded the correct URL for the Datamuse API (that i forgot to fix while testing offline-features in v.1.2.0)
 
 
 """
@@ -48,12 +51,6 @@ class NotAWordError(Exception):
 
 class CreateValidationError(Exception):
     pass
-
-
-win = False
-lives = 5
-hints = 2
-iterations = 0
 
 def input_validation(answer, create):
 
@@ -108,7 +105,7 @@ MYSTERY_WORD_BANK = SOLUTION_WORDS
 try:
     # gets 1000 words from datamuse to put it in the MYSTERY_WORD_BANK list
     response = requests.get(
-        "https://api.datamu3se.com/words",
+        "https://api.datamuse.com/words",
         params={"sp": "?????", "max": 1000, "md": "f"},
         timeout=3,
     )
@@ -128,7 +125,18 @@ except requests.exceptions.RequestException:
     print(f"{BOLD}{RED}Could not reach the Datamuse Word API ❌{RESET}; using the default word list.")
     api_online = False
 
-def main(win, lives, hints, iterations):
+
+
+
+
+
+
+def main():
+
+    win = False
+    lives = 5
+    hints = 2
+    iterations = 0
 
     mystery_word = random.choice(MYSTERY_WORD_BANK)
     # mystery_word = "would"
@@ -238,4 +246,4 @@ def main(win, lives, hints, iterations):
 
 
 if __name__ == "__main__":
-    main(win, lives, hints, iterations)
+    main()
