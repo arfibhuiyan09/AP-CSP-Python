@@ -4,10 +4,14 @@ All notable changes to this project will be documented in this file. This projec
 
 For AP CSP tracking, refer to the [README.md](README.md) file.
 
+## [2026-12-31]
+### Changed
+- Updated [`cli_wordle.py`](Python/misc/side-projects/terminal-games/cli_wordle.py) to have ANSI text formatting (via [`ansi.py`](Python/misc/side-projects/ui-helper/ansi.py) import), prevented script recursion after losing by removing the recalling of the main() function, and overhauled the WORDS list outside the program to modularlise the script ([`Python/misc/side-projects/ui-helper/imports/CLI_WORDLE/offline_words.py`](Python/misc/side-projects/ui-helper/imports/CLI_WORDLE/offline_words.py) by splitting the list into two seperate lists (SOLUTION_WORDS with 1362 words and ALLOWED_WORDS with 12,504 words) ) --> `v.1.2.0`
+
 ## [2026-12-30]
 ### Added
-- Released [`Python/misc/side-projects/terminal-games/cli_wordle.py`](Python/misc/side-projects/terminal-games/cli_wordle.py) as a functional CLI-Wordle app that features custom error-handling (via `raise`), Datamuse API integration (supporting up to 1,000 generated words, real-word validation, and an offline fallback list), and MUCH more (read changelog in the file more info). --> `v.1.1.0`
-- Added [`Python/misc/side-projects/terminal-games/cli_wordle.py`](Python/misc/side-projects/terminal-games/cli_wordle.py) to the "side-project standouts" list in [README.md](README.md)
+- Released [`cli_wordle.py`](Python/misc/side-projects/terminal-games/cli_wordle.py) as a functional CLI-Wordle app featuring custom error-handling (via `raise`), Datamuse API integration (frequency-filtered word generation, real-word validation, and an offline fallback list), custom `'create'` word mode, and a modular definition hint system in [`Python/misc/side-projects/ui-helper/imports/CLI_WORDLE/hints.py`](Python/misc/side-projects/ui-helper/imports/CLI_WORDLE/hints.py). My Magnum Opus, if you can call it so. --> `v.1.1.0`
+- Added [`cli_wordle.py`](Python/misc/side-projects/terminal-games/cli_wordle.py) to the "side-project standouts" list in [README.md](README.md)
 ### Changed
 - Renamed `wordle.py` to [`cli_wordle.py`](Python/misc/side-projects/terminal-games/cli_wordle.py)
 - Added hyperlinks in the `Side Project Standouts` in README.md
@@ -19,7 +23,7 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 ## [2026-12-28]
 ### Changed
 - Fixed several bugs that inaccurately represented powerball odds in [`Python/misc/side-projects/tools/powerball_simulation.py`](Python/misc/side-projects/tools/powerball_simulation.py) alongside adding better input-validation (via raising negative ticket inputs), adding a stopwatch, and adding ANSI formatting. --> `v.1.1.0`
-- Added [`Python/misc/side-projects/terminal-games/powerball_simulation.py`](Python/misc/side-projects/terminal-games/powerball_simulation.py) to the "side-project standouts" list in [README.md](README.md)
+- Added [`powerball_simulation.py`](Python/misc/side-projects/terminal-games/powerball_simulation.py) to the "side-project standouts" list in [README.md](README.md)
 ### Removed
 - Removed [`the_most_inefficient_2func_calc.py`](Python/misc/side-projects/misc/the_most_inefficient_2func_calc.py) from the "side-project standouts" list in [README.md](README.md)
 ## [2026-12-27]
@@ -33,7 +37,7 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
   - [`rand_num.py`](Python/misc/side-projects/terminal-games/rand_num.py) --> `v.1.2.0`
   - [`rng_simulation.py`](Python/misc/side-projects/terminal-games/rng_simulation.py) --> `v.1.0.2`
 - [`Python/misc/side-projects/tools`](Python/misc/side-projects/tools): A folder only for calculations and utilies
-  - [`random_riddles.py`](Python/misc/side-projects/tools/random_riddles.py)
+  - [`Python/misc/side-projects/tools/random_riddles.py`](Python/misc/side-projects/tools/random_riddles.py)
   - [`tilapia_index_conversion.py`](Python/misc/side-projects/tools/tilapia_index_conversion.py) --> `v.1.1.0`
 - [`Python/misc/side-projects/ui-helper`](Python/misc/side-projects/ui-helper): A folder only scripts that help stylise or format text
   - [`ansi.py`](Python/misc/side-projects/ui-helper/ansi.py)
@@ -43,10 +47,10 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
   - [`the_most_inefficient_2func_calc.py`](Python/misc/side-projects/misc/the_most_inefficient_2func_calc.py) --> `v.1.0.0`
 
 ### Changed
-- Renamed `Python/misc/side-projects/RNG_simulation.py` --> [`Python/misc/side-projects/terminal-games/rng_simulation.py`](Python/misc/side-projects/terminal-games/rng_simulation.py) to maintain naming consistancy in the folder --> `v.1.0.2`
-- Edited [`Python/misc/side-projects/ui-helper/typewriter.py`](Python/misc/side-projects/ui-helper/typewriter.py) to make the `type_effect(text, WPM)` function versatile to any script --> `v.1.3.0`
+- Renamed `Python/misc/side-projects/RNG_simulation.py` --> [`rng_simulation.py`](Python/misc/side-projects/terminal-games/rng_simulation.py) to maintain naming consistancy in the folder --> `v.1.0.2`
+- Edited [`typewriter.py`](Python/misc/side-projects/ui-helper/typewriter.py) to make the `type_effect(text, WPM)` function versatile to any script --> `v.1.3.0`
     - Tested it with [`digit_game.py`](Python/misc/side-projects/terminal-games/digit_game.py)
-- Revamped or Added Docstring Changelogs to each script in [`Python/misc/side-projects`](Python/misc/side-projects)
+- Revamped or Added Docstring Changelogs to each script in [`side-projects`](Python/misc/side-projects)
 - Fixed the inconsistant filepaths in `changelog.md`
 - Updated [`Python/misc/README.md`](Python/misc/README.md) to be updated (12/26/26)
 
@@ -54,11 +58,11 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 ### Added
 - [`Python/misc/side-projects/misc/is_it_christmas.py`](Python/misc/side-projects/misc/is_it_christmas.py): A binary script to determine whether it is Christmas or not. --> `v.1.2.0`
 ### Changed
-- Renamed `Python/misc/IO` and `Python/misc/IO/IO.py` --> [`Python/misc/File_IO`](Python/misc/File_IO) and [`Python/misc/File_IO/File_IO.py`](Python/misc/File_IO/File_IO.py) respectively
+- Renamed `Python/misc/IO` and `Python/misc/IO/IO.py` --> [`File_IO`](Python/misc/File_IO) and [`File_IO.py`](Python/misc/File_IO/File_IO.py) respectively
 
 ## [2026-12-24] - Major Repo Update
 ### Changed
-- Added code in [`Python/misc/side-projects/ui-helper/typewriter.py`](Python/misc/side-projects/ui-helper/typewriter.py) to allow the user to input a custom WPM speed to display the text, and added ANSI formatting in it --> `v.1.2.0`
+- Added code in [`typewriter.py`](Python/misc/side-projects/ui-helper/typewriter.py) to allow the user to input a custom WPM speed to display the text, and added ANSI formatting in it --> `v.1.2.0`
 - Changed the code in ALL programs containing ANSI formatting to import the ansi.py file instead of declaring variables from ansi.py in the program
 - Revamped the [README.md](README.md) file to show broader milestones, and quick links rather than detailed file summaries (that's what `changelog.md` is for)
 ### Removed
@@ -69,7 +73,7 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 - [`Python/misc/side-projects/terminal-games/rng_simulation.py`](Python/misc/side-projects/terminal-games/rng_simulation.py): A text-based incremental game where you earn money manually and passively while buying tiered RNG multiplier crates to reach $100,000,000. --> `v.1.0.1`
 - Created a gitignored folder `Python/misc/IO/user_files`.
 ### Changed
-- Added code in [`Python/misc/File_IO/File_IO.py`](Python/misc/File_IO/File_IO.py) for any new files outputted by the user to not appear in git pushes.
+- Added code in [`File_IO.py`](Python/misc/File_IO/File_IO.py) for any new files outputted by the user to not appear in git pushes.
 - Changed the entire `changelog.md` file to have hyperlinks directing to their respective files.
 ### Removed
 - Removed the entire `SemVer` section in the [README.md](README.md) file.
@@ -90,21 +94,21 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 
 ## [2026-12-09]
 ### Changed
-- Added code-tracing with functions demos in [`notes/AP-CSP-Notes-Q2.md`](notes/AP-CSP-Notes-Q2.md) with a MS paint flowchart aswell.
+- Added code-tracing with functions demos in [`AP-CSP-Notes-Q2.md`](notes/AP-CSP-Notes-Q2.md) with a MS paint flowchart aswell.
 
 ## [2026-12-04]
 ### Added
-- Tested file I/O in [`Python/misc/File_IO`](Python/misc/File_IO/) with [`File_IO.py`](Python/misc/File_IO/File_IO.py) including reading, writing, appending, and deleting.
+- Tested file I/O in [`Python/misc/File_IO`](Python/misc/File_IO/) with [`Python/misc/File_IO/File_IO.py`](Python/misc/File_IO/File_IO.py) including reading, writing, appending, and deleting.
 ### Removed
 - Removed `Python/misc/side-projects/totally_a_normal_calculator.py`.
 
 ## [2026-12-01]
 ### Added
-- Added a customizable, pre-selected speed feature to [`Python/misc/side-projects/ui-helper/typewriter.py`](Python/misc/side-projects/ui-helper/typewriter.py) --> `v.1.1.0`.
+- Added a customizable, pre-selected speed feature to [`typewriter.py`](Python/misc/side-projects/ui-helper/typewriter.py) --> `v.1.1.0`.
 
 ## [2026-11-30]
 ### Changed
-- Added video notes for functions and for loops in [`notes/AP-CSP-Notes-Q2.md`](notes/AP-CSP-Notes-Q2.md) with examples.
+- Added video notes for functions and for loops in [`AP-CSP-Notes-Q2.md`](notes/AP-CSP-Notes-Q2.md) with examples.
 
 ## [2026-11-27]
 ### Added
@@ -114,11 +118,11 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 
 ## [2026-11-25]
 ### Changed
-- Finished [`notes/misc/Q2-midterm-reflection.md`](notes/misc/Q2-midterm-reflection.md) with all 25 questions.
+- Finished [`Q2-midterm-reflection.md`](notes/misc/Q2-midterm-reflection.md) with all 25 questions.
 
 ## [2026-11-19]
 ### Changed
-- Updated [`notes/misc/Q2-midterm-reflection.md`](notes/misc/Q2-midterm-reflection.md) to add Q5 and Q6.
+- Updated [`Q2-midterm-reflection.md`](notes/misc/Q2-midterm-reflection.md) to add Q5 and Q6.
 
 ## [2026-11-18]
 ### Added
@@ -126,11 +130,11 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 
 ## [2026-11-13]
 ### Changed
-- Refactored some of the responses in [`notes/Worksheets/Ethical-Uses-of-AI.md`](notes/Worksheets/Ethical-Uses-of-AI.md).
+- Refactored some of the responses in [`Ethical-Uses-of-AI.md`](notes/Worksheets/Ethical-Uses-of-AI.md).
 
 ## [2026-11-10]
 ### Changed
-- Updated [`notes/AP-CSP-Notes-Q2.md`](notes/AP-CSP-Notes-Q2.md) to include review of `while` loops.
+- Updated [`AP-CSP-Notes-Q2.md`](notes/AP-CSP-Notes-Q2.md) to include review of `while` loops.
 
 ## [2026-11-09]
 ### Added
@@ -158,15 +162,15 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 ### Added
 - Created `3.5 Boolean Logic/` directory.
 ### Changed
-- Updated [`notes/AP-CSP-Notes-Q2.md`](notes/AP-CSP-Notes-Q2.md) with additional nested condition practices.
+- Updated [`AP-CSP-Notes-Q2.md`](notes/AP-CSP-Notes-Q2.md) with additional nested condition practices.
 
 ## [2026-10-28]
 ### Changed
-- Updated [`notes/AP-CSP-Notes-Q2.md`](notes/AP-CSP-Notes-Q2.md) with nested if-else programming practice logs.
+- Updated [`AP-CSP-Notes-Q2.md`](notes/AP-CSP-Notes-Q2.md) with nested if-else programming practice logs.
 
 ## [2026-10-27]
 ### Changed
-- Updated [`notes/AP-CSP-Notes-Q2.md`](notes/AP-CSP-Notes-Q2.md) with regular conditional syntax practice logs.
+- Updated [`AP-CSP-Notes-Q2.md`](notes/AP-CSP-Notes-Q2.md) with regular conditional syntax practice logs.
 
 ## [2026-10-26]
 ### Added
@@ -174,51 +178,51 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 
 ## [2026-10-21]
 ### Changed
-- Updated [`Python/misc/side-projects/terminal-games/rand_num.py`](Python/misc/side-projects/terminal-games/rand_num.py) to lower print verbosity and increase algorithm performance. --> `v.1.1.1`
+- Updated [`rand_num.py`](Python/misc/side-projects/terminal-games/rand_num.py) to lower print verbosity and increase algorithm performance. --> `v.1.1.1`
 
 ## [2026-10-20]
 ### Changed
-- Corrected syntax on broken code blocks inside [`notes/AP-CSP-Notes-Q1.md`](notes/AP-CSP-Notes-Q1.md).
+- Corrected syntax on broken code blocks inside [`AP-CSP-Notes-Q1.md`](notes/AP-CSP-Notes-Q1.md).
 
 ## [2026-10-16]
 ### Added
 - [`notes/AP-CSP-Notes-Q2.md`](notes/AP-CSP-Notes-Q2.md) to start tracking second-quarter concepts.
 ### Changed
-- Renamed `notes/AP-CSP-Notes.md` --> [`notes/AP-CSP-Notes-Q1.md`](notes/AP-CSP-Notes-Q1.md) to split lecture tracking by quarter for better readability.
+- Renamed `notes/AP-CSP-Notes.md` --> [`AP-CSP-Notes-Q1.md`](notes/AP-CSP-Notes-Q1.md) to split lecture tracking by quarter for better readability.
 
 ## [2026-10-15]
 ### Changed
-- Updated [`notes/AP-CSP-Notes.md`](notes/AP-CSP-Notes-Q1.md) to add an internal index directory structure.
+- Updated [`AP-CSP-Notes-Q1.md`](notes/AP-CSP-Notes-Q1.md) to add an internal index directory structure.
 
 ## [2026-10-14]
 ### Changed
-- Updated [`notes/AP-CSP-Notes.md`](notes/AP-CSP-Notes-Q1.md) with truth tables and logic verification charts.
+- Updated [`AP-CSP-Notes-Q1.md`](notes/AP-CSP-Notes-Q1.md) with truth tables and logic verification charts.
 
 ## [2026-10-13]
 ### Changed
-- Updated [`notes/AP-CSP-Notes.md`](notes/AP-CSP-Notes-Q1.md) with Boolean expression principles (`not`, `and`, `or`).
+- Updated [`AP-CSP-Notes-Q1.md`](notes/AP-CSP-Notes-Q1.md) with Boolean expression principles (`not`, `and`, `or`).
 
 ## [2026-10-10]
 ### Changed
-- Updated [`Python/misc/side-projects/terminal-games/rand_num.py`](Python/misc/side-projects/terminal-games/rand_num.py) with custom search implementations (Binary, Linear, and Bogo search). --> `v.1.1.0`
+- Updated [`rand_num.py`](Python/misc/side-projects/terminal-games/rand_num.py) with custom search implementations (Binary, Linear, and Bogo search). --> `v.1.1.0`
 
 ## [2026-10-07]
 ### Changed
-- Updated [`notes/AP-CSP-Notes.md`](notes/AP-CSP-Notes-Q1.md) with manual array execution tracking and loop matrix analysis.
+- Updated [`AP-CSP-Notes-Q1.md`](notes/AP-CSP-Notes-Q1.md) with manual array execution tracking and loop matrix analysis.
 
 ## [2026-10-06]
 ### Changed
-- Updated [`notes/AP-CSP-Notes.md`](notes/AP-CSP-Notes-Q1.md) with error profiling logs regarding `while True` statements.
+- Updated [`AP-CSP-Notes-Q1.md`](notes/AP-CSP-Notes-Q1.md) with error profiling logs regarding `while True` statements.
 
 ## [2026-10-05]
 ### Added
 - [`Python/misc/side-projects/ui-helper/typewriter.py`](Python/misc/side-projects/ui-helper/typewriter.py) to experiment with time delays and standard stream parameters. --> `v.1.0.0`
 ### Changed
-- Fixed [`Python/misc/side-projects/terminal-games/rand_num.py`](Python/misc/side-projects/terminal-games/rand_num.py) by removing one space in a `for` loop --> `v.1.0.1`
+- Fixed [`rand_num.py`](Python/misc/side-projects/terminal-games/rand_num.py) by removing one space in a `for` loop --> `v.1.0.1`
 
 ## [2026-10-04]
 ### Added
-- Created [`Python/misc/side-projects/`](Python/misc/side-projects/) workspace directory.
+- Created [`Python/misc/side-projects`](Python/misc/side-projects/) workspace directory.
 - Created [`Python/misc/side-projects/terminal-games/rand_num.py`](Python/misc/side-projects/terminal-games/rand_num.py), which lets users play a higher/lower number-guessing game or generate random numbers within custom bounds, then return to the menu or quit. --> `v.1.0.0`
 ### Changed
 - Updated `3.10 Lists/scenario2_cont_list.py` to include functional docstrings.
@@ -238,7 +242,7 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 - Created `3.10 Lists/` directory.
 - `3.10 Lists/scenario2_cont_list.py` for the introductory lists lecture.
 ### Changed
-- Updated [`notes/AP-CSP-Notes.md`](notes/AP-CSP-Notes-Q1.md) with primitive sequence data structures tracking.
+- Updated [`AP-CSP-Notes-Q1.md`](notes/AP-CSP-Notes-Q1.md) with primitive sequence data structures tracking.
 
 ## [2026-09-29] - Major Repo Update
 ### Added
@@ -267,7 +271,7 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 - `internet_layers.py` (Individual Contest 2).
 - `letter_grades.py` (Individual Contest 2).
 ### Changed
-- Updated [`notes/AP-CSP-Notes.md`](notes/AP-CSP-Notes-Q1.md).
+- Updated [`AP-CSP-Notes-Q1.md`](notes/AP-CSP-Notes-Q1.md).
 ### Deleted
 - `receipt_total.py`.
 
@@ -303,8 +307,8 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 
 ## [2026-09-14]
 ### Added
-- Created [`notes/`](notes/) folder.
-- [`notes/AP-CSP-Notes.md`](notes/AP-CSP-Notes-Q1.md)
+- Created [`notes`](notes/) folder.
+- [`notes/AP-CSP-Notes-Q1.md`](notes/AP-CSP-Notes-Q1.md)
 - `check_drink_driving_status.py`
 
 ## [2026-09-11]
