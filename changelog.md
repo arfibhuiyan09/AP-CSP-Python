@@ -9,7 +9,7 @@ For AP CSP tracking, refer to the [README.md](README.md) file.
 - **Updated [`cli_wordle.py`](Python/misc/side-projects/terminal-games/cli_wordle.py) (`v.1.2.1`):**
   - Added ANSI text formatting (via [`ansi.py`](Python/misc/side-projects/ui-helper/ansi.py) import).
   - Prevented script recursion after losing by removing the recalling of the `main()` function.
-  - Overhauled the `WORDS` list outside the program to modularize the script ([`offline_words.py`](Python/misc/side-projects/ui-helper/imports/CLI_WORDLE/offline_words.py)) by splitting the list into two separate lists (`SOLUTION_WORDS` with 1,362 words and `ALLOWED_WORDS` with 12,504 words).
+  - Extracted the 5-letter word lists into [`offline_words.py`](Python/misc/side-projects/ui-helper/imports/CLI_WORDLE/offline_words.py) (`SOLUTION_WORDS` with 1,362 words and `ALLOWED_WORDS` with 12,504 words) to separate word data from `cli_wordle.py`.
 
 
 ## [2026-12-30]
