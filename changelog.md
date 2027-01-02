@@ -4,9 +4,19 @@ All notable changes to this project will be documented in this file. This projec
 
 For AP CSP tracking, refer to the [README.md](README.md) file.
 
+## [2027-01-01]
+### Added
+- Created [`Python/misc/unspecified/new_years_resolution.py`](Python/misc/unspecified/new_years_resolution.py) which is basically a 8-ball with new years resolutions --> `v.1.0.0`
+- Added a ton of vibe-coded text styliser scripts to decorate text in projects (sometimes its okay to vibe-code, maybe i'll rewrite it some day)
+  - [`Python/misc/util/glitch.py`](Python/misc/util/glitch.py)
+  - [`Python/misc/util/spinner.py`](Python/misc/util/spinner.py)
+  - [`Python/misc/util/pulse.py`](Python/misc/util/pulse.py)
+### Changed
+- Renamed `ui-helper/` to `util` to add more importable scripts in any niche
+
 ## [2026-12-31]
 ### Changed
-- **Updated [`cli_wordle.py`](Python/misc/side-projects/terminal-games/cli_wordle.py) (`v.1.2.1`):**
+- Updated [`cli_wordle.py`](Python/misc/side-projects/terminal-games/cli_wordle.py) (`v.1.2.1`):
   - Added ANSI text formatting (via [`ansi.py`](Python/misc/side-projects/ui-helper/ansi.py) import).
   - Prevented script recursion after losing by removing the recalling of the `main()` function.
   - Extracted the 5-letter word lists into [`offline_words.py`](Python/misc/side-projects/ui-helper/imports/CLI_WORDLE/offline_words.py) (`SOLUTION_WORDS` with 1,362 words and `ALLOWED_WORDS` with 12,504 words) to separate word data from `cli_wordle.py`.
